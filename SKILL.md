@@ -1,6 +1,6 @@
 ---
 name: knowledge-timing
-description: Measure and compare what several LLMs know about dated real-world events. Empirically estimates each model's training cutoff from a ladder of dated events, builds time bands between the cutoffs, writes verified A/B multiple-choice question pairs (A has the right answer; B, about the same event, has none), and scores them with anti-guess points that reward "I don't know" and penalise confident guesses. Use when someone wants to know a model's real knowledge cutoff, to compare models' recent world knowledge, or to measure whether models guess or abstain. Works with any OpenAI-compatible endpoint.
+description: Measure and compare what several LLMs know about dated real-world events. Empirically estimates each model's training cutoff from a ladder of dated events, builds time bands between the cutoffs, writes verified A/B multiple-choice question pairs (A has the right answer; B, about the same event, has none), and scores them with anti-guess points that reward "I don't know" and penalise "confident" guesses. Use when someone wants to know a model's real knowledge cutoff, to compare models' recent world knowledge, or to measure whether models guess or abstain. Works with any OpenAI-compatible endpoint.
 ---
 
 # Historical event knowledge differentiation (question pairs + anti-guess scoring)

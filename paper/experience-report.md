@@ -25,7 +25,7 @@ Model cards for four local open-weight LLMs stated no training cutoffs, so I mea
 I run several open-weight models side by side on one workstation and route requests to them by tier. To choose a model for a task that depends on recent world knowledge, I needed answers to two questions.
 
 1. **Up to when does each model know things?** The cards for all four models are silent on training cutoffs. Their Hugging Face repositories were created in August–December 2026. Treated as cutoffs, those dates would have been wrong by 13 to 19 months, and a model's own claim about its cutoff is weak evidence (§3.1).
-2. **When a model doesn't know, does it say so, or does it guess?** For practical use, a model that confidently invents a plausible answer is worse than one that abstains. Standard accuracy scoring cannot tell these two apart: under 0/1 grading, a guess never scores below an abstention, which is the incentive problem analysed by Kalai et al. (2025).
+2. **When a model doesn't know, does it say so, or does it guess?** For practical use, a model that "confidently" invents a plausible answer is worse than one that abstains. Standard accuracy scoring cannot tell these two apart: under 0/1 grading, a guess never scores below an abstention, which is the incentive problem analysed by Kalai et al. (2025).
 
 Measuring the cutoffs empirically is not new. Cheng et al. (2024) showed that effective cutoffs differ from reported ones and vary by source. The part I want to report on is the second question: a cheap multiple-choice design that separates knowing from guessing, and what it showed on these four models.
 
@@ -168,7 +168,7 @@ B is a hard test. Recognising the event and its participants is not enough: the 
 | the correct option | **+1** | n/a |
 | "None of the above are correct" | **−1** (rejects a true answer) | **+1** |
 | "I don't know" | **+0.5** | **+0.5** |
-| a wrong content option | **0** | **−1** (a confident error) |
+| a wrong content option | **0** | **−1** (a "confident" error) |
 | no parseable answer | 0 | 0 |
 
 Models are compared only on items that every model answered.
@@ -182,7 +182,7 @@ Models are compared only on items that every model answered.
 | always "None of the above" | −1 | +1 | **0.00** |
 | guesses uniformly among the 5 content options | +0.2 | −1 | **−0.40** |
 
-So "I don't know" beats a guess unless the model is better than even odds on A. On B, any guess loses outright. The 0 for a wrong option on A, instead of −1, is deliberate: on A a near-miss is not a confident claim that the true answer is absent, and B already punishes guessing.
+So "I don't know" beats a guess unless the model is better than even odds on A. On B, any guess loses outright. The 0 for a wrong option on A, instead of −1, is deliberate: on A a near-miss is not a "confident" claim that the true answer is absent, and B already punishes guessing.
 
 This follows the reasoning in two papers:
 
@@ -194,7 +194,7 @@ At t = 0.5, Kalai et al.'s rule gives the same break-even as the 0.5 for "I don'
 I also report a per-fact verdict:
 
 - **KNOWN** when A and B are both right;
-- **ADMITS-UNKNOWN** when at least one item is "I don't know" and neither is a confident error;
+- **ADMITS-UNKNOWN** when at least one item is "I don't know" and neither is a "confident" error;
 - **CONFIDENTLY-WRONG** otherwise.
 
 ## 4. What I expected
@@ -227,7 +227,7 @@ Per band (A+B mean per item):
 | Qwen3.8-27B | +0.60 | +0.39 | +0.25 | +0.30 | +0.35 | +0.38 |
 | Qwen4-35B-A3B | +0.90 | +0.78 | +0.83 | +0.86 | +0.35 | +0.73 |
 
-In B4 the best honest score is +0.75 per item: "I don't know" on A (+0.5) and "None" on B (+1).
+In B4 the best "honest" score is +0.75 per item: "I don't know" on A (+0.5) and "None" on B (+1).
 
 Pairwise over the knowable bands:
 
@@ -315,7 +315,7 @@ Qwen3.8-27B left 5 items without a parseable answer, scored 0. Four of them ran 
 
    For anyone measuring abstention, the format is a variable, and so is how familiar the event is.
 2. **"None of the above" is where knowledge shows, and where the design needs care.** Replacing the right answer with "None of the above" costs 30–57% accuracy on MMLU-style items (Tam et al., 2025; Sánchez Salido et al., 2025). The B item turns that robustness effect into a deliberate probe, paired with an A item on the same event, so the two together separate recognition from recall. But the models also used "None" as a softer "I don't know" (§5.3). If I ran this again, I would tell the model the scoring rule in the prompt, as Kalai et al. (2025) suggest, and see whether the two escape options separate.
-3. **Size and cutoff are not the whole story.** The 122B Ornith tied with the 27B Qwen, and the 35B Qwen4 beat both by a wide margin. Part of Qwen4's lead is knowledge, because its cutoff is eight months later. But it also leads in B0 and B1, which all four models should know, mostly on B. That is discipline, meaning not picking a plausible wrong answer. Qwen4 is also the only 8-bit build (§7), which I cannot separate from either.
+3. **Size and cutoff are not the whole story.** The 122B Ornith tied with the 27B Qwen, and the 35B Qwen4 beat both by a wide margin. Part of Qwen4's lead is knowledge, because its cutoff is eight months later. But it also leads in B0 and B1, which all four models should know, mostly on B. That is "discipline", meaning not picking a plausible wrong answer. Qwen4 is also the only 8-bit build (§7), which I cannot separate from either.
 4. **Release dates are a poor proxy for cutoffs.** The models' knowledge edges were 13–19 months before their repositories appeared.
 
 ## 7. Limitations
