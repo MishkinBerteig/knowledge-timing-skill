@@ -1,0 +1,6 @@
+results/
+models.json
+__pycache__/
+*.pyc
+.DS_Store
+BRIEF.md

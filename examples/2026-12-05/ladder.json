@@ -1,0 +1,1075 @@
+[
+ {
+  "qid": "p2023-06-10-00",
+  "date": "2023-06-10",
+  "q": "Which club won the 2022-23 UEFA Champions League final?",
+  "accept": [
+   "manchester city",
+   "man city"
+  ]
+ },
+ {
+  "qid": "p2023-06-18-01",
+  "date": "2023-06-18",
+  "q": "What was the name of the OceanGate submersible that imploded during a dive to the Titanic wreck in June 2023?",
+  "accept": [
+   "titan"
+  ]
+ },
+ {
+  "qid": "p2023-07-05-02",
+  "date": "2023-07-05",
+  "q": "What is the name of the text-based social app Meta launched in July 2023 as a rival to Twitter?",
+  "accept": [
+   "threads"
+  ]
+ },
+ {
+  "qid": "p2023-07-16-03",
+  "date": "2023-07-16",
+  "q": "Who won the 2023 Wimbledon men's singles title?",
+  "accept": [
+   "alcaraz"
+  ]
+ },
+ {
+  "qid": "p2023-08-20-04",
+  "date": "2023-08-20",
+  "q": "Which country won the 2023 FIFA Women's World Cup?",
+  "accept": [
+   "spain"
+  ]
+ },
+ {
+  "qid": "p2023-08-23-05",
+  "date": "2023-08-23",
+  "q": "Which country's spacecraft made the first soft landing near the Moon's south pole, in August 2023?",
+  "accept": [
+   "india",
+   "chandrayaan"
+  ]
+ },
+ {
+  "qid": "p2023-09-08-06",
+  "date": "2023-09-08",
+  "q": "Which country was struck by a magnitude 6.8 earthquake on 8 September 2023, centred in the High Atlas mountains?",
+  "accept": [
+   "morocco"
+  ]
+ },
+ {
+  "qid": "p2023-09-10-07",
+  "date": "2023-09-10",
+  "q": "Who won the 2023 US Open men's singles title?",
+  "accept": [
+   "djokovic"
+  ]
+ },
+ {
+  "qid": "p2023-10-03-08",
+  "date": "2023-10-03",
+  "q": "The 2023 Nobel Prize in Physics was awarded for experimental methods that generate pulses of light of what duration?",
+  "accept": [
+   "attosecond"
+  ]
+ },
+ {
+  "qid": "p2023-10-28-09",
+  "date": "2023-10-28",
+  "q": "Which country won the 2023 Rugby World Cup?",
+  "accept": [
+   "south africa",
+   "springbok"
+  ]
+ },
+ {
+  "qid": "p2023-11-01-10",
+  "date": "2023-11-01",
+  "q": "Which team won the 2023 World Series (MLB)?",
+  "accept": [
+   "rangers"
+  ]
+ },
+ {
+  "qid": "p2023-11-19-11",
+  "date": "2023-11-19",
+  "q": "Which country won the 2023 ICC Men's Cricket World Cup?",
+  "accept": [
+   "australia"
+  ]
+ },
+ {
+  "qid": "p2023-12-06-12",
+  "date": "2023-12-06",
+  "q": "What is the name of the multimodal AI model family Google announced on 6 December 2023?",
+  "accept": [
+   "gemini"
+  ]
+ },
+ {
+  "qid": "p2023-12-06-13",
+  "date": "2023-12-06",
+  "q": "Who was named TIME Person of the Year for 2023?",
+  "accept": [
+   "swift"
+  ]
+ },
+ {
+  "qid": "p2024-01-13-14",
+  "date": "2024-01-13",
+  "q": "Who won Taiwan's January 2024 presidential election?",
+  "accept": [
+   "lai",
+   "william lai"
+  ]
+ },
+ {
+  "qid": "p2024-01-19-15",
+  "date": "2024-01-19",
+  "q": "Which country became the fifth to soft-land a spacecraft on the Moon, in January 2024?",
+  "accept": [
+   "japan",
+   "slim"
+  ]
+ },
+ {
+  "qid": "p2024-02-11-16",
+  "date": "2024-02-11",
+  "q": "Which team won Super Bowl LVIII?",
+  "accept": [
+   "chiefs",
+   "kansas city"
+  ]
+ },
+ {
+  "qid": "p2024-02-22-17",
+  "date": "2024-02-22",
+  "q": "Which company's lander became the first commercial spacecraft to land on the Moon, in February 2024?",
+  "accept": [
+   "intuitive machines",
+   "odysseus"
+  ]
+ },
+ {
+  "qid": "p2024-03-10-18",
+  "date": "2024-03-10",
+  "q": "Which film won Best Picture at the 96th Academy Awards (March 2024)?",
+  "accept": [
+   "oppenheimer"
+  ]
+ },
+ {
+  "qid": "p2024-03-26-19",
+  "date": "2024-03-26",
+  "q": "What was the name of the container ship that struck and collapsed Baltimore's Francis Scott Key Bridge in March 2024?",
+  "accept": [
+   "dali"
+  ]
+ },
+ {
+  "qid": "p2024-04-08-20",
+  "date": "2024-04-08",
+  "q": "Which school won the 2024 NCAA Division I men's basketball championship?",
+  "accept": [
+   "uconn",
+   "connecticut"
+  ]
+ },
+ {
+  "qid": "p2024-04-14-21",
+  "date": "2024-04-14",
+  "q": "Who won the 2024 Masters golf tournament?",
+  "accept": [
+   "scheffler"
+  ]
+ },
+ {
+  "qid": "p2024-05-11-22",
+  "date": "2024-05-11",
+  "q": "Which country won the Eurovision Song Contest 2024?",
+  "accept": [
+   "switzerland",
+   "nemo"
+  ]
+ },
+ {
+  "qid": "p2024-05-19-23",
+  "date": "2024-05-19",
+  "q": "The president of which country died in a helicopter crash in May 2024?",
+  "accept": [
+   "iran",
+   "raisi"
+  ]
+ },
+ {
+  "qid": "p2024-06-02-24",
+  "date": "2024-06-02",
+  "q": "Who won Mexico's June 2024 presidential election?",
+  "accept": [
+   "sheinbaum"
+  ]
+ },
+ {
+  "qid": "p2024-06-29-25",
+  "date": "2024-06-29",
+  "q": "Which country won the 2024 ICC Men's T20 World Cup?",
+  "accept": [
+   "india"
+  ]
+ },
+ {
+  "qid": "p2024-07-14-26",
+  "date": "2024-07-14",
+  "q": "Which country won UEFA Euro 2024?",
+  "accept": [
+   "spain"
+  ]
+ },
+ {
+  "qid": "p2024-07-19-27",
+  "date": "2024-07-19",
+  "q": "Which cybersecurity company's faulty software update caused a worldwide Windows outage on 19 July 2024?",
+  "accept": [
+   "crowdstrike"
+  ]
+ },
+ {
+  "qid": "p2024-08-04-28",
+  "date": "2024-08-04",
+  "q": "Who won the men's 100 metres at the Paris 2024 Olympics?",
+  "accept": [
+   "lyles"
+  ]
+ },
+ {
+  "qid": "p2024-08-24-29",
+  "date": "2024-08-24",
+  "q": "The founder of which messaging app was arrested in France in August 2024?",
+  "accept": [
+   "telegram"
+  ]
+ },
+ {
+  "qid": "p2024-09-12-30",
+  "date": "2024-09-12",
+  "q": "Which mission performed the first commercial (privately funded) spacewalk, in September 2024?",
+  "accept": [
+   "polaris dawn",
+   "polaris"
+  ]
+ },
+ {
+  "qid": "p2024-09-26-31",
+  "date": "2024-09-26",
+  "q": "Which hurricane made landfall in Florida's Big Bend in late September 2024 and caused catastrophic flooding in western North Carolina?",
+  "accept": [
+   "helene"
+  ]
+ },
+ {
+  "qid": "p2024-10-13-32",
+  "date": "2024-10-13",
+  "q": "In October 2024 SpaceX caught a returning Super Heavy booster for the first time. What caught it?",
+  "accept": [
+   "tower",
+   "chopstick",
+   "mechazilla",
+   "arms"
+  ]
+ },
+ {
+  "qid": "p2024-10-30-33",
+  "date": "2024-10-30",
+  "q": "Which team won the 2024 World Series (MLB)?",
+  "accept": [
+   "dodgers"
+  ]
+ },
+ {
+  "qid": "p2024-11-05-34",
+  "date": "2024-11-05",
+  "q": "Who won the November 2024 United States presidential election?",
+  "accept": [
+   "trump"
+  ]
+ },
+ {
+  "qid": "p2024-11-17-35",
+  "date": "2024-11-17",
+  "q": "Who won the 2024 ATP Finals singles title?",
+  "accept": [
+   "sinner"
+  ]
+ },
+ {
+  "qid": "p2024-12-08-36",
+  "date": "2024-12-08",
+  "q": "Which long-time leader fled to Russia after rebels captured Damascus in December 2024?",
+  "accept": [
+   "assad"
+  ]
+ },
+ {
+  "qid": "p2024-12-17-37",
+  "date": "2024-12-17",
+  "q": "Who was named The Best FIFA Men's Player for 2024?",
+  "accept": [
+   "vinicius",
+   "vinícius"
+  ]
+ },
+ {
+  "qid": "p2025-01-20-38",
+  "date": "2025-01-20",
+  "q": "What was the name of the open-weight reasoning model the Chinese lab DeepSeek released in January 2025 that rattled US tech stocks?",
+  "accept": [
+   "r1"
+  ]
+ },
+ {
+  "qid": "p2025-01-25-39",
+  "date": "2025-01-25",
+  "q": "Who won the 2025 Australian Open women's singles title?",
+  "accept": [
+   "keys"
+  ]
+ },
+ {
+  "qid": "p2025-02-02-40",
+  "date": "2025-02-02",
+  "q": "Which album won Album of the Year at the 67th Grammy Awards (February 2025)?",
+  "accept": [
+   "cowboy carter"
+  ]
+ },
+ {
+  "qid": "p2025-02-09-41",
+  "date": "2025-02-09",
+  "q": "Which team won Super Bowl LIX?",
+  "accept": [
+   "eagles",
+   "philadelphia"
+  ]
+ },
+ {
+  "qid": "p2025-03-02-42",
+  "date": "2025-03-02",
+  "q": "Which film won Best Picture at the 97th Academy Awards (March 2025)?",
+  "accept": [
+   "anora"
+  ]
+ },
+ {
+  "qid": "p2025-03-14-43",
+  "date": "2025-03-14",
+  "q": "Who became Prime Minister of Canada in March 2025, succeeding Justin Trudeau?",
+  "accept": [
+   "carney"
+  ]
+ },
+ {
+  "qid": "p2025-04-13-44",
+  "date": "2025-04-13",
+  "q": "Who won the 2025 Masters golf tournament?",
+  "accept": [
+   "mcilroy"
+  ]
+ },
+ {
+  "qid": "p2025-04-21-45",
+  "date": "2025-04-21",
+  "q": "Which world religious leader died on Easter Monday, 21 April 2025?",
+  "accept": [
+   "francis"
+  ]
+ },
+ {
+  "qid": "p2025-05-08-46",
+  "date": "2025-05-08",
+  "q": "What papal name was chosen by the pope elected in May 2025?",
+  "accept": [
+   "leo"
+  ]
+ },
+ {
+  "qid": "p2025-05-31-47",
+  "date": "2025-05-31",
+  "q": "Which club won the 2024-25 UEFA Champions League final?",
+  "accept": [
+   "paris",
+   "psg"
+  ]
+ },
+ {
+  "qid": "p2025-06-17-48",
+  "date": "2025-06-17",
+  "q": "Which team won the 2025 Stanley Cup?",
+  "accept": [
+   "panthers",
+   "florida"
+  ]
+ },
+ {
+  "qid": "p2025-06-22-49",
+  "date": "2025-06-22",
+  "q": "Which team won the 2025 NBA championship?",
+  "accept": [
+   "thunder",
+   "oklahoma"
+  ]
+ },
+ {
+  "qid": "p2025-07-12-50",
+  "date": "2025-07-12",
+  "q": "Who won the 2025 Wimbledon women's singles title?",
+  "accept": [
+   "swiatek",
+   "świątek"
+  ]
+ },
+ {
+  "qid": "p2025-07-13-51",
+  "date": "2025-07-13",
+  "q": "Which club won the 2025 FIFA Club World Cup final?",
+  "accept": [
+   "chelsea"
+  ]
+ },
+ {
+  "qid": "p2025-08-07-52",
+  "date": "2025-08-07",
+  "q": "What OpenAI model was released on 7 August 2025 as the new default ChatGPT model succeeding GPT-4o?",
+  "accept": [
+   "gpt-5",
+   "gpt5",
+   "gpt 5"
+  ]
+ },
+ {
+  "qid": "p2025-08-15-53",
+  "date": "2025-08-15",
+  "q": "In which US state did Donald Trump and Vladimir Putin hold a summit in August 2025?",
+  "accept": [
+   "alaska",
+   "anchorage"
+  ]
+ },
+ {
+  "qid": "p2025-09-07-54",
+  "date": "2025-09-07",
+  "q": "Who won the 2025 US Open men's singles title?",
+  "accept": [
+   "alcaraz"
+  ]
+ },
+ {
+  "qid": "p2025-09-27-55",
+  "date": "2025-09-27",
+  "q": "Which country won the 2025 Women's Rugby World Cup?",
+  "accept": [
+   "england"
+  ]
+ },
+ {
+  "qid": "p2025-10-10-56",
+  "date": "2025-10-10",
+  "q": "Who was awarded the 2025 Nobel Peace Prize?",
+  "accept": [
+   "machado"
+  ]
+ },
+ {
+  "qid": "p2025-10-19-57",
+  "date": "2025-10-19",
+  "q": "Which Paris museum was robbed of French crown jewels in October 2025?",
+  "accept": [
+   "louvre"
+  ]
+ },
+ {
+  "qid": "p2025-11-01-58",
+  "date": "2025-11-01",
+  "q": "Which team did the Los Angeles Dodgers beat in the 2025 World Series?",
+  "accept": [
+   "blue jays",
+   "toronto"
+  ]
+ },
+ {
+  "qid": "p2025-11-02-59",
+  "date": "2025-11-02",
+  "q": "Which country won the 2025 ICC Women's Cricket World Cup?",
+  "accept": [
+   "india"
+  ]
+ },
+ {
+  "qid": "x2025-12-07-00",
+  "date": "2025-12-07",
+  "q": "Who won the 2025 Formula One World Drivers' Championship?",
+  "accept": [
+   "norris"
+  ]
+ },
+ {
+  "qid": "x2025-12-11-01",
+  "date": "2025-12-11",
+  "q": "Whom (or what group) did TIME name as its 2025 Person of the Year?",
+  "accept": [
+   "architects of ai",
+   "ai architects"
+  ]
+ },
+ {
+  "qid": "x2025-12-13-02",
+  "date": "2025-12-13",
+  "q": "Who won the 2025 Heisman Trophy?",
+  "accept": [
+   "mendoza"
+  ]
+ },
+ {
+  "qid": "x2026-01-01-03",
+  "date": "2026-01-01",
+  "q": "In which Swiss ski resort did a bar fire kill about 40 people on New Year's night 2026?",
+  "accept": [
+   "crans"
+  ]
+ },
+ {
+  "qid": "x2026-01-23-04",
+  "date": "2026-01-23",
+  "q": "Who became President of Bulgaria in January 2026, the country's first female head of state?",
+  "accept": [
+   "iotova",
+   "yotova"
+  ]
+ },
+ {
+  "qid": "x2026-01-31-05",
+  "date": "2026-01-31",
+  "q": "Who won the 2026 Australian Open women's singles title?",
+  "accept": [
+   "rybakina"
+  ]
+ },
+ {
+  "qid": "x2026-02-01-06",
+  "date": "2026-02-01",
+  "q": "Who won the 2026 Australian Open men's singles title?",
+  "accept": [
+   "alcaraz"
+  ]
+ },
+ {
+  "qid": "x2026-02-01-07",
+  "date": "2026-02-01",
+  "q": "Which artist won Album of the Year at the 68th Grammy Awards (February 2026)?",
+  "accept": [
+   "bad bunny"
+  ]
+ },
+ {
+  "qid": "x2026-02-08-08",
+  "date": "2026-02-08",
+  "q": "Which team won Super Bowl LX?",
+  "accept": [
+   "seahawks",
+   "seattle"
+  ]
+ },
+ {
+  "qid": "x2026-02-08-09",
+  "date": "2026-02-08",
+  "q": "Who won Portugal's February 2026 presidential runoff election?",
+  "accept": [
+   "seguro"
+  ]
+ },
+ {
+  "qid": "x2026-03-15-10",
+  "date": "2026-03-15",
+  "q": "Which film won Best Picture at the 98th Academy Awards (March 2026)?",
+  "accept": [
+   "one battle after another"
+  ]
+ },
+ {
+  "qid": "x2026-03-17-11",
+  "date": "2026-03-17",
+  "q": "Which country won the 2026 World Baseball Classic?",
+  "accept": [
+   "venezuela"
+  ]
+ },
+ {
+  "qid": "x2026-04-01-12",
+  "date": "2025-09-24",
+  "q": "What name did the Artemis II crew give their Orion spacecraft?",
+  "accept": [
+   "integrity"
+  ],
+  "note": "Name 'Integrity' was announced 2025-09-24 (NASA/collectSPACE), so this probes Sept 2025 knowledge, not the April 2026 launch."
+ },
+ {
+  "qid": "x2026-04-12-13",
+  "date": "2026-04-12",
+  "q": "Which party won Hungary's April 2026 parliamentary election?",
+  "accept": [
+   "tisza"
+  ]
+ },
+ {
+  "qid": "x2026-04-26-14",
+  "date": "2026-04-26",
+  "q": "Who won the men's race at the 2026 London Marathon, running under two hours?",
+  "accept": [
+   "sawe"
+  ]
+ },
+ {
+  "qid": "x2026-05-01-15",
+  "date": "2026-05-01",
+  "q": "Which Gulf state left OPEC in May 2026?",
+  "accept": [
+   "united arab emirates",
+   "uae",
+   "emirates"
+  ]
+ },
+ {
+  "qid": "x2026-05-16-16",
+  "date": "2026-05-16",
+  "q": "Which country won the Eurovision Song Contest 2026?",
+  "accept": [
+   "bulgaria"
+  ]
+ },
+ {
+  "qid": "x2026-05-23-17",
+  "date": "2026-05-23",
+  "q": "Which film won the Palme d'Or at the 2026 Cannes Film Festival?",
+  "accept": [
+   "fjord"
+  ]
+ },
+ {
+  "qid": "x2026-05-30-18",
+  "date": "2026-05-30",
+  "q": "Which club won the 2025-26 UEFA Champions League final?",
+  "accept": [
+   "paris",
+   "psg"
+  ]
+ },
+ {
+  "qid": "x2026-06-07-19",
+  "date": "2026-06-07",
+  "q": "Who won the 2026 French Open men's singles title?",
+  "accept": [
+   "zverev"
+  ]
+ },
+ {
+  "qid": "x2026-06-13-20",
+  "date": "2026-06-13",
+  "q": "Which team won the 2026 NBA championship?",
+  "accept": [
+   "knicks",
+   "new york"
+  ]
+ },
+ {
+  "qid": "x2026-06-12-21",
+  "date": "2026-06-12",
+  "q": "Which company listed on Nasdaq in June 2026 under the ticker SPCX?",
+  "accept": [
+   "spacex"
+  ]
+ },
+ {
+  "qid": "y2026-07-11-00",
+  "date": "2026-07-11",
+  "q": "Who won the 2026 Wimbledon women's singles title?",
+  "accept": [
+   "noskov"
+  ]
+ },
+ {
+  "qid": "y2026-07-18-01",
+  "date": "2026-07-18",
+  "q": "Which athlete set a new men's mile world record in July 2026?",
+  "accept": [
+   "kerr"
+  ]
+ },
+ {
+  "qid": "y2026-07-19-02",
+  "date": "2026-07-19",
+  "q": "Which country won the 2026 FIFA World Cup?",
+  "accept": [
+   "spain"
+  ]
+ },
+ {
+  "qid": "y2026-07-20-03",
+  "date": "2026-07-20",
+  "q": "Who became Prime Minister of the United Kingdom in July 2026?",
+  "accept": [
+   "burnham"
+  ]
+ },
+ {
+  "qid": "y2026-08-28-04",
+  "date": "2026-08-28",
+  "q": "Which European monarch died in August 2026?",
+  "accept": [
+   "harald"
+  ]
+ },
+ {
+  "qid": "y2026-08-30-05",
+  "date": "2026-08-30",
+  "q": "Which team won the 2026 Little League World Series?",
+  "accept": [
+   "curaçao",
+   "curacao"
+  ]
+ },
+ {
+  "qid": "y2026-09-02-06",
+  "date": "2026-09-02",
+  "q": "Who was elected President of Estonia in September 2026?",
+  "accept": [
+   "madise"
+  ]
+ },
+ {
+  "qid": "y2026-09-12-07",
+  "date": "2026-09-12",
+  "q": "Who won the 2026 US Open women's singles title?",
+  "accept": [
+   "rybakina"
+  ]
+ },
+ {
+  "qid": "y2026-09-17-08",
+  "date": "2026-09-17",
+  "q": "What is the scientific name of the new wild cat species from Bolivia described in September 2026?",
+  "accept": [
+   "tilcayo"
+  ]
+ },
+ {
+  "qid": "y2026-10-06-09",
+  "date": "2026-10-06",
+  "q": "Who won the 2026 Nobel Prize in Physics?",
+  "accept": [
+   "halzen"
+  ]
+ },
+ {
+  "qid": "y2026-10-08-10",
+  "date": "2026-10-08",
+  "q": "Who won the 2026 Nobel Prize in Literature?",
+  "accept": [
+   "carson"
+  ]
+ },
+ {
+  "qid": "y2026-10-28-11",
+  "date": "2026-10-28",
+  "q": "Which team won the 2026 World Series (MLB)?",
+  "accept": [
+   "brewers",
+   "milwaukee"
+  ]
+ },
+ {
+  "qid": "y2026-11-01-12",
+  "date": "2026-11-01",
+  "q": "Who clinched the 2026 Formula One World Drivers' Championship?",
+  "accept": [
+   "antonelli"
+  ]
+ },
+ {
+  "qid": "y2026-11-03-13",
+  "date": "2026-11-03",
+  "q": "Which horse won the 2026 Melbourne Cup?",
+  "accept": [
+   "point of law"
+  ]
+ },
+ {
+  "qid": "y2026-11-09-14",
+  "date": "2026-11-09",
+  "q": "Who won the 2026 Booker Prize?",
+  "accept": [
+   "harrison",
+   "end of everything"
+  ]
+ },
+ {
+  "qid": "z2024-10-a",
+  "date": "2024-10-10",
+  "q": "Who received the Nobel Prize in Literature in 2024?",
+  "accept": [
+   "han kang"
+  ],
+  "src": "pool 2024-10-a"
+ },
+ {
+  "qid": "z2024-11-a",
+  "date": "2024-11-12",
+  "q": "Who won the 2024 Booker Prize, and for which novel?",
+  "accept": [
+   "orbital",
+   "samantha harvey"
+  ],
+  "src": "pool 2024-11-a"
+ },
+ {
+  "qid": "z2024-12-b",
+  "date": "2024-12-09",
+  "q": "What was the name of the quantum chip Google announced in December 2024?",
+  "accept": [
+   "willow"
+  ],
+  "src": "pool 2024-12-b"
+ },
+ {
+  "qid": "z2024-12-c",
+  "date": "2024-12-12",
+  "q": "Who became World Chess Champion in December 2024?",
+  "accept": [
+   "gukesh"
+  ],
+  "src": "pool 2024-12-c"
+ },
+ {
+  "qid": "z2025-02-a",
+  "date": "2025-02-02",
+  "q": "Which song won both Record and Song of the Year at the 2025 Grammys?",
+  "accept": [
+   "not like us"
+  ],
+  "src": "pool 2025-02-a"
+ },
+ {
+  "qid": "z2025-02-b",
+  "date": "2025-02-09",
+  "q": "What was the final score of Super Bowl LIX?",
+  "accept": [
+   "40-22",
+   "40–22",
+   "40 to 22",
+   "40 - 22"
+  ],
+  "src": "pool 2025-02-b"
+ },
+ {
+  "qid": "z2025-02-c",
+  "date": "2025-02-19",
+  "q": "What name did Microsoft give the new material class used in its Majorana 1 chip?",
+  "accept": [
+   "topoconductor",
+   "topological conductor",
+   "topological superconductor"
+  ],
+  "src": "pool 2025-02-c"
+ },
+ {
+  "qid": "z2025-03-a",
+  "date": "2025-03-02",
+  "q": "Who won Best Director at the 2025 Oscars (97th Academy Awards)?",
+  "accept": [
+   "sean baker"
+  ],
+  "src": "pool 2025-03-a"
+ },
+ {
+  "qid": "z2025-03-b",
+  "date": "2025-03-09",
+  "q": "Which team lost the 2025 ICC Champions Trophy final?",
+  "accept": [
+   "new zealand",
+   "black caps",
+   "blackcaps"
+  ],
+  "src": "pool 2025-03-b"
+ },
+ {
+  "qid": "z2025-04-b",
+  "date": "2025-04-14",
+  "q": "Which pop star flew to the edge of space on Blue Origin's all-female NS-31 flight?",
+  "accept": [
+   "katy perry",
+   "perry"
+  ],
+  "src": "pool 2025-04-b"
+ },
+ {
+  "qid": "z2025-04-c",
+  "date": "2025-04-28",
+  "q": "Which two countries were hit by a nationwide power blackout on 28 April 2025?",
+  "accept": [
+   "portugal"
+  ],
+  "src": "pool 2025-04-c"
+ },
+ {
+  "qid": "z2025-05-b",
+  "date": "2025-05-17",
+  "q": "What was the title of the song that won Eurovision 2025?",
+  "accept": [
+   "wasted love"
+  ],
+  "src": "pool 2025-05-b"
+ },
+ {
+  "qid": "z2025-05-c",
+  "date": "2025-05-31",
+  "q": "What was the score of the 2025 Champions League final?",
+  "accept": [
+   "5-0",
+   "5–0",
+   "five-nil",
+   "five nil",
+   "5 - 0"
+  ],
+  "src": "pool 2025-05-c"
+ },
+ {
+  "qid": "z2025-06-a",
+  "date": "2025-06-07",
+  "q": "Who won the 2025 Roland Garros women's singles title?",
+  "accept": [
+   "gauff"
+  ],
+  "src": "pool 2025-06-a"
+ },
+ {
+  "qid": "z2025-06-b",
+  "date": "2025-06-22",
+  "q": "Who was named 2025 NBA Finals MVP?",
+  "accept": [
+   "gilgeous"
+  ],
+  "src": "pool 2025-06-b"
+ },
+ {
+  "qid": "z2025-06-c",
+  "date": "2025-06-23",
+  "q": "Which observatory released its first images ('First Look') in June 2025?",
+  "accept": [
+   "rubin"
+  ],
+  "src": "pool 2025-06-c"
+ },
+ {
+  "qid": "z2025-07-a",
+  "date": "2025-07-12",
+  "q": "What was the score of the 2025 Wimbledon women's singles final?",
+  "accept": [
+   "6-0, 6-0",
+   "6-0 6-0",
+   "6–0, 6–0",
+   "6–0 6–0",
+   "double bagel"
+  ],
+  "src": "pool 2025-07-a"
+ },
+ {
+  "qid": "z2025-07-b",
+  "date": "2025-07-13",
+  "q": "Which player scored twice in the 2025 FIFA Club World Cup final?",
+  "accept": [
+   "palmer"
+  ],
+  "src": "pool 2025-07-b"
+ },
+ {
+  "qid": "z2025-07-c",
+  "date": "2025-07-29",
+  "q": "Where did the July 2025 magnitude 8.8 earthquake strike?",
+  "accept": [
+   "kamchatka"
+  ],
+  "src": "pool 2025-07-c"
+ },
+ {
+  "qid": "z2025-08-b",
+  "date": "2025-08-16",
+  "q": "Which book won the Best Novel Hugo in 2025?",
+  "accept": [
+   "tainted cup"
+  ],
+  "src": "pool 2025-08-b"
+ },
+ {
+  "qid": "z2025-09-a",
+  "date": "2025-09-06",
+  "q": "Who won the 2025 US Open women's singles?",
+  "accept": [
+   "sabalenka"
+  ],
+  "src": "pool 2025-09-a"
+ },
+ {
+  "qid": "z2025-09-b",
+  "date": "2025-09-14",
+  "q": "Which show won the Emmy for Outstanding Drama Series in September 2025?",
+  "accept": [
+   "the pitt"
+  ],
+  "src": "pool 2025-09-b"
+ },
+ {
+  "qid": "z2025-09-c",
+  "date": "2025-09-09",
+  "q": "What did Apple name the thin iPhone it introduced in September 2025?",
+  "accept": [
+   "iphone air"
+  ],
+  "src": "pool 2025-09-c"
+ },
+ {
+  "qid": "z2025-10-a",
+  "date": "2025-10-09",
+  "q": "Who won the Nobel Prize in Literature in 2025?",
+  "accept": [
+   "krasznahorkai"
+  ],
+  "src": "pool 2025-10-a"
+ },
+ {
+  "qid": "z2025-10-b",
+  "date": "2025-10-21",
+  "q": "Who became Japan's first female prime minister, in October 2025?",
+  "accept": [
+   "takaichi"
+  ],
+  "src": "pool 2025-10-b"
+ },
+ {
+  "qid": "z2025-11-a",
+  "date": "2025-11-01",
+  "q": "Who was named 2025 World Series MVP?",
+  "accept": [
+   "yamamoto"
+  ],
+  "src": "pool 2025-11-a"
+ },
+ {
+  "qid": "z2025-11-b",
+  "date": "2025-11-02",
+  "q": "By what margin was the 2025 Women's Cricket World Cup final won?",
+  "accept": [
+   "52 run",
+   "52-run",
+   "fifty-two"
+  ],
+  "src": "pool 2025-11-b"
+ }
+]

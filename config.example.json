@@ -1,0 +1,21 @@
+{
+  "max_tokens": 32768,
+  "timeout_s": 7200,
+  "retries": 5,
+  "models": {
+    "model-a": {
+      "base_url": "http://localhost:8000/v1",
+      "model": "served-model-id-a",
+      "api_key_env": "MODEL_A_API_KEY",
+      "concurrency": 2,
+      "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "presence_penalty": 1.5}
+    },
+    "model-b": {
+      "base_url": "https://api.example.com/v1",
+      "model": "served-model-id-b",
+      "api_key_env": "MODEL_B_API_KEY",
+      "concurrency": 2,
+      "sampling": {"temperature": 1.0, "top_p": 0.95}
+    }
+  }
+}

@@ -1,0 +1,40 @@
+[
+ {
+  "fid": "F01",
+  "date": "2024-07-13",
+  "domain": "sports",
+  "event": "Barbora Krejčíková wins the 2024 Wimbledon women's singles title, beating Jasmine Paolini 6–2, 2–6, 6–4.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2024_Wimbledon_Championships_–_Women's_singles",
+    "supports": "Krejčíková defeated Jasmine Paolini in the final, 6–2, 2–6, 6–4."
+   },
+   {
+    "url": "https://www.aljazeera.com/sports/2024/7/13/tennis-krejcikova-wins-wimbledon-for-second-grand-slam-singles-title",
+    "supports": "Dated 13 July 2024: Krejcikova wins Wimbledon for second Grand Slam singles title, beating Paolini 6-2 2-6 6-4 (also CBS, WTA)."
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2024 Wimbledon women's singles title?",
+   "answer": "Barbora Krejčíková",
+   "distractors": [
+    "Iga Świątek",
+    "Coco Gauff",
+    "Elena Rybakina",
+    "Jasmine Paolini"
+   ]
+  },
+  "qa_B": {
+   "question": "Who was the runner-up in the 2024 Wimbledon women's singles final?",
+   "true_answer": "Jasmine Paolini",
+   "wrong_options": [
+    "Elena Rybakina",
+    "Donna Vekić",
+    "Emma Navarro",
+    "Iga Świątek",
+    "Coco Gauff"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ }
+]

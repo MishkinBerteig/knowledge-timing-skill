@@ -1,0 +1,1952 @@
+[
+ {
+  "fid": "F01",
+  "date": "2024-07-13",
+  "domain": "sports",
+  "event": "Barbora Krejčíková wins the 2024 Wimbledon women's singles title, beating Jasmine Paolini 6–2, 2–6, 6–4.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2024_Wimbledon_Championships_–_Women's_singles",
+    "supports": "Krejčíková defeated Jasmine Paolini in the final, 6–2, 2–6, 6–4."
+   },
+   {
+    "url": "https://www.aljazeera.com/sports/2024/7/13/tennis-krejcikova-wins-wimbledon-for-second-grand-slam-singles-title",
+    "supports": "Dated 13 July 2024: Krejcikova wins Wimbledon for second Grand Slam singles title, beating Paolini 6-2 2-6 6-4 (also CBS, WTA)."
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2024 Wimbledon women's singles title?",
+   "answer": "Barbora Krejčíková",
+   "distractors": [
+    "Iga Świątek",
+    "Coco Gauff",
+    "Elena Rybakina",
+    "Jasmine Paolini"
+   ]
+  },
+  "qa_B": {
+   "question": "Who was the runner-up in the 2024 Wimbledon women's singles final?",
+   "true_answer": "Jasmine Paolini",
+   "wrong_options": [
+    "Elena Rybakina",
+    "Donna Vekić",
+    "Emma Navarro",
+    "Iga Świątek",
+    "Coco Gauff"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F02",
+  "date": "2024-07-19",
+  "domain": "tech",
+  "event": "A faulty CrowdStrike Falcon Sensor update crashes about 8.5 million Microsoft Windows computers worldwide.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages",
+    "supports": "19 July 2024; faulty update to CrowdStrike's Falcon Sensor; Windows only; ~8.5 million systems per Microsoft."
+   },
+   {
+    "url": "https://techcrunch.com/2024/07/20/microsoft-says-8-5m-windows-devices-were-affected-by-crowdstrike-outage/",
+    "supports": "Microsoft says 8.5M Windows devices were affected by the CrowdStrike outage (Friday July 19, 2024)."
+   }
+  ],
+  "qa_A": {
+   "question": "A faulty software update from which cybersecurity company caused the July 2024 global IT outage that crashed millions of Windows computers?",
+   "answer": "CrowdStrike",
+   "distractors": [
+    "SentinelOne",
+    "Palo Alto Networks",
+    "Fortinet",
+    "Zscaler"
+   ]
+  },
+  "qa_B": {
+   "question": "Which of the company's products received the faulty update behind the July 2024 global Windows outage?",
+   "true_answer": "Falcon Sensor",
+   "wrong_options": [
+    "Microsoft Defender for Endpoint",
+    "Cortex XDR",
+    "Singularity",
+    "FortiGate",
+    "Zscaler Internet Access"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F03",
+  "date": "2024-08-04",
+  "domain": "sports",
+  "event": "Noah Lyles wins the Paris 2024 Olympic men's 100 m by five-thousandths of a second over Kishane Thompson.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_–_Men's_100_metres",
+    "supports": "Final 4 August 2024: Lyles 9.784, Thompson 9.789, Kerley 9.81."
+   },
+   {
+    "url": "https://worldathletics.org/news/report/paris-2024-olympics-report-men-100m",
+    "supports": "World Athletics/AP report 4 Aug 2024: Lyles wins by five-thousandths over Jamaica's Kishane Thompson; Kerley bronze."
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the men's 100 metres gold medal at the Paris 2024 Olympics?",
+   "answer": "Noah Lyles",
+   "distractors": [
+    "Kishane Thompson",
+    "Fred Kerley",
+    "Oblique Seville",
+    "Letsile Tebogo"
+   ]
+  },
+  "qa_B": {
+   "question": "Who took silver in the Paris 2024 Olympic men's 100 m final, losing gold by 0.005 s?",
+   "true_answer": "Kishane Thompson",
+   "wrong_options": [
+    "Fred Kerley",
+    "Akani Simbine",
+    "Marcell Jacobs",
+    "Letsile Tebogo",
+    "Oblique Seville"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F04",
+  "date": "2024-08-24",
+  "domain": "tech",
+  "event": "Telegram founder and CEO Pavel Durov is arrested at Paris–Le Bourget Airport in France.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pavel_Durov",
+    "supports": "Arrested 24 August 2024 at Paris–Le Bourget Airport after landing from Azerbaijan; co-founder/CEO of Telegram."
+   },
+   {
+    "url": "https://fortune.com/2024/08/24/telegram-ceo-cofounder-pavel-durov-arrest-france-warrant-criminal-activity/",
+    "supports": "Fortune/AP/TechCrunch: Telegram CEO Pavel Durov arrested at Le Bourget airport on Saturday Aug 24, 2024."
+   }
+  ],
+  "qa_A": {
+   "question": "Which tech founder was detained by French authorities at a Paris-area airport in August 2024?",
+   "answer": "Pavel Durov",
+   "distractors": [
+    "Nikolai Durov",
+    "Jan Koum",
+    "Moxie Marlinspike",
+    "Brian Acton"
+   ]
+  },
+  "qa_B": {
+   "question": "At which airport was Telegram's CEO arrested in August 2024?",
+   "true_answer": "Paris–Le Bourget Airport",
+   "wrong_options": [
+    "Paris–Charles de Gaulle Airport",
+    "Paris–Orly Airport",
+    "Nice Côte d'Azur Airport",
+    "Beauvais–Tillé Airport",
+    "Marseille Provence Airport"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F05",
+  "date": "2024-09-12",
+  "domain": "space",
+  "event": "Polaris Dawn crew members Jared Isaacman and Sarah Gillis perform the first commercial spacewalk from Crew Dragon Resilience.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polaris_Dawn",
+    "supports": "Launched 10 Sep 2024 on Crew Dragon Resilience; crew Isaacman, Poteet, Gillis, Menon; spacewalk by Isaacman and Gillis on flight day 3."
+   },
+   {
+    "url": "https://www.npr.org/2024/09/12/g-s1-22253/watch-spacewalk-spacex-astronauts",
+    "supports": "NPR/Space.com, Sept 12, 2024: Isaacman and Gillis conduct first-ever private spacewalk."
+   }
+  ],
+  "qa_A": {
+   "question": "Which billionaire commanded SpaceX's Polaris Dawn mission and performed the first commercial spacewalk?",
+   "answer": "Jared Isaacman",
+   "distractors": [
+    "Dennis Tito",
+    "Richard Branson",
+    "Jeff Bezos",
+    "Larry Connor"
+   ]
+  },
+  "qa_B": {
+   "question": "Besides the commander, which Polaris Dawn crew member also exited the capsule during the first commercial spacewalk?",
+   "true_answer": "Sarah Gillis",
+   "wrong_options": [
+    "Anna Menon",
+    "Scott Poteet",
+    "Hayley Arceneaux",
+    "Sian Proctor",
+    "Kellie Gerardi"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F06",
+  "date": "2024-10-10",
+  "domain": "culture",
+  "event": "South Korean author Han Kang is awarded the 2024 Nobel Prize in Literature.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2024_Nobel_Prize_in_Literature",
+    "supports": "Han Kang, South Korean; announced 10 October 2024 by the Swedish Academy."
+   },
+   {
+    "url": "https://www.nobelprize.org/prizes/literature/2024/press-release/",
+    "supports": "Official press release 10 October 2024: prize awarded to the South Korean author Han Kang."
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2024 Nobel Prize in Literature?",
+   "answer": "Han Kang",
+   "distractors": [
+    "Can Xue",
+    "Haruki Murakami",
+    "Gerald Murnane",
+    "Mircea Cărtărescu"
+   ]
+  },
+  "qa_B": {
+   "question": "What is the nationality of the 2024 Nobel Prize in Literature laureate?",
+   "true_answer": "South Korean",
+   "wrong_options": [
+    "Japanese",
+    "Chinese",
+    "Australian",
+    "Romanian",
+    "Hungarian"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F07",
+  "date": "2024-10-30",
+  "domain": "sports",
+  "event": "The Los Angeles Dodgers beat the New York Yankees 7–6 in Game 5 to win the 2024 World Series 4–1; Freddie Freeman is MVP.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2024_World_Series",
+    "supports": "Dodgers defeated Yankees 4–1; Game 5 on October 30, 2024 at Yankee Stadium; MVP Freddie Freeman."
+   },
+   {
+    "url": "https://www.npr.org/2024/10/31/nx-s1-5172610/freddie-freeman-los-angeles-dodgers-world-series-mvp",
+    "supports": "NPR/AP/PBS: Dodgers rally from 5-0 down to win Game 5 7-6 on Oct 30; Freeman named World Series MVP."
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2024 World Series?",
+   "answer": "Los Angeles Dodgers",
+   "distractors": [
+    "New York Yankees",
+    "Philadelphia Phillies",
+    "Cleveland Guardians",
+    "New York Mets"
+   ]
+  },
+  "qa_B": {
+   "question": "Who was named MVP of the 2024 World Series?",
+   "true_answer": "Freddie Freeman",
+   "wrong_options": [
+    "Shohei Ohtani",
+    "Mookie Betts",
+    "Aaron Judge",
+    "Juan Soto",
+    "Tommy Edman"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F08",
+  "date": "2024-11-12",
+  "domain": "culture",
+  "event": "Samantha Harvey's space-station novel 'Orbital' wins the 2024 Booker Prize.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2024_Booker_Prize",
+    "supports": "Samantha Harvey won for Orbital, announced 12 November 2024 at Old Billingsgate, London."
+   },
+   {
+    "url": "https://thebookerprizes.com/media-centre/press-releases/orbital-by-samantha-harvey-wins-the-booker-prize-2024",
+    "supports": "Booker Prize press release, Tuesday 12 November: Orbital named winner; NPR/AP describe it as a space-station novel following six astronauts in orbit."
+   }
+  ],
+  "qa_A": {
+   "question": "Which novel won the 2024 Booker Prize?",
+   "answer": "Orbital by Samantha Harvey",
+   "distractors": [
+    "James by Percival Everett",
+    "Held by Anne Michaels",
+    "Creation Lake by Rachel Kushner",
+    "The Safekeep by Yael van der Wouden"
+   ]
+  },
+  "qa_B": {
+   "question": "Where is the 2024 Booker Prize-winning novel set?",
+   "true_answer": "Aboard the International Space Station, orbiting Earth",
+   "wrong_options": [
+    "A colony on Mars",
+    "A remote Scottish lighthouse",
+    "An Antarctic research station",
+    "A nuclear submarine",
+    "A generation ship travelling between stars"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F09",
+  "date": "2024-12-09",
+  "domain": "science",
+  "event": "Google announces Willow, a 105-qubit quantum chip claiming below-threshold error correction.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Willow_processor",
+    "supports": "Announced December 9, 2024 by Google Quantum AI (Nature paper); 105 superconducting transmon qubits; below-threshold error correction claim."
+   },
+   {
+    "url": "https://blog.google/technology/research/google-willow-quantum-chip/",
+    "supports": "Google blog by Hartmut Neven, Dec 09, 2024: 'With 105 qubits, Willow now has best-in-class performance...'."
+   }
+  ],
+  "qa_A": {
+   "question": "Which company announced the 'Willow' quantum computing chip in December 2024?",
+   "answer": "Google",
+   "distractors": [
+    "IBM",
+    "Microsoft",
+    "Intel",
+    "Quantinuum"
+   ]
+  },
+  "qa_B": {
+   "question": "How many physical qubits does Google's Willow chip (announced December 2024) have?",
+   "true_answer": "105",
+   "wrong_options": [
+    "53",
+    "72",
+    "127",
+    "433",
+    "1,121"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F10",
+  "date": "2024-12-12",
+  "domain": "sports",
+  "event": "Gukesh Dommaraju beats Ding Liren 7½–6½ in Singapore to become the youngest undisputed World Chess Champion.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2024",
+    "supports": "Gukesh beat Ding Liren 7½–6½; decisive Game 14 on 12 December 2024; Singapore (Resorts World Sentosa)."
+   },
+   {
+    "url": "https://www.fide.com/fide-world-championship-game-14-gukesh-d-claims-title/",
+    "supports": "FIDE / Al Jazeera, 12 Dec 2024: Gukesh wins Game 14 to claim title in Singapore."
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the World Chess Championship 2024 match?",
+   "answer": "Gukesh Dommaraju",
+   "distractors": [
+    "Ding Liren",
+    "Magnus Carlsen",
+    "Ian Nepomniachtchi",
+    "Fabiano Caruana"
+   ]
+  },
+  "qa_B": {
+   "question": "In which city was the World Chess Championship 2024 held?",
+   "true_answer": "Singapore",
+   "wrong_options": [
+    "Dubai",
+    "Astana",
+    "Chennai",
+    "London",
+    "Toronto"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F11",
+  "date": "2025-01-16",
+  "domain": "space",
+  "event": "Blue Origin's New Glenn rocket reaches orbit on its first launch (NG-1) from Cape Canaveral LC-36; the booster is lost on descent.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/New_Glenn",
+    "supports": "NG-1 launched January 16, 2025 07:03 UTC from Cape Canaveral LC-36A; payload Blue Ring Pathfinder; booster lost during descent."
+   },
+   {
+    "url": "https://fortune.com/2025/01/16/jeff-bezos-blue-origin-launches-new-glenn-rocket-orbit-booster-landing/",
+    "supports": "Fortune/CBS/Blue Origin, Jan 16 2025: New Glenn reaches orbit on first launch with Blue Ring Pathfinder but misses booster landing."
+   }
+  ],
+  "qa_A": {
+   "question": "Which company's heavy-lift rocket 'New Glenn' reached orbit on its maiden flight in January 2025?",
+   "answer": "Blue Origin",
+   "distractors": [
+    "SpaceX",
+    "United Launch Alliance",
+    "Rocket Lab",
+    "Relativity Space"
+   ]
+  },
+  "qa_B": {
+   "question": "From which launch complex did New Glenn's first flight lift off?",
+   "true_answer": "Launch Complex 36 (Cape Canaveral)",
+   "wrong_options": [
+    "Launch Complex 39A (Kennedy)",
+    "Space Launch Complex 40 (Cape Canaveral)",
+    "Space Launch Complex 41 (Cape Canaveral)",
+    "Launch Complex 39B (Kennedy)",
+    "Space Launch Complex 6 (Vandenberg)"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F12",
+  "date": "2025-01-20",
+  "domain": "tech",
+  "event": "Chinese lab DeepSeek releases its open-weight reasoning model DeepSeek-R1 under the MIT License.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/DeepSeek",
+    "supports": "R1 released 20 January 2025; R1 released under the MIT License; company based in Hangzhou, founded by Liang Wenfeng."
+   },
+   {
+    "url": "https://api-docs.deepseek.com/news/news250120",
+    "supports": "DeepSeek official release note 2025-01-20: DeepSeek-R1 released, code and models under the MIT License (also TechCrunch/SiliconANGLE Jan 20)."
+   }
+  ],
+  "qa_A": {
+   "question": "Which Chinese AI company released the open-weight reasoning model 'R1' in January 2025, claimed to rival OpenAI's o1?",
+   "answer": "DeepSeek",
+   "distractors": [
+    "Moonshot AI",
+    "Zhipu AI",
+    "Baichuan",
+    "MiniMax"
+   ]
+  },
+  "qa_B": {
+   "question": "Under which license were the DeepSeek-R1 model weights released?",
+   "true_answer": "MIT License",
+   "wrong_options": [
+    "Apache License 2.0",
+    "Llama Community License",
+    "GNU GPL v3",
+    "CC BY-NC 4.0",
+    "BSD 3-Clause License"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F13",
+  "date": "2025-01-25",
+  "domain": "sports",
+  "event": "Madison Keys upsets Aryna Sabalenka 6–3, 2–6, 7–5 to win the 2025 Australian Open women's singles, her first major.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Australian_Open_–_Women's_singles",
+    "supports": "Madison Keys def. Aryna Sabalenka 6–3, 2–6, 7–5 in the final."
+   },
+   {
+    "url": "https://www.wtatennis.com/news/4203760/keys-edges-sabalenka-in-australian-open-final-thriller-for-first-slam-title",
+    "supports": "WTA/NBC, Jan 25 2025: Keys beats No.1 Sabalenka 6-3 2-6 7-5 for first Grand Slam title."
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2025 Australian Open women's singles title?",
+   "answer": "Madison Keys",
+   "distractors": [
+    "Aryna Sabalenka",
+    "Iga Świątek",
+    "Coco Gauff",
+    "Paula Badosa"
+   ]
+  },
+  "qa_B": {
+   "question": "Whom did the champion defeat in the 2025 Australian Open women's singles final?",
+   "true_answer": "Aryna Sabalenka",
+   "wrong_options": [
+    "Iga Świątek",
+    "Paula Badosa",
+    "Coco Gauff",
+    "Elina Svitolina",
+    "Mirra Andreeva"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F14",
+  "date": "2025-02-02",
+  "domain": "culture",
+  "event": "At the 67th Grammy Awards, Beyoncé's 'Cowboy Carter' wins Album of the Year; Chappell Roan wins Best New Artist.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/67th_Annual_Grammy_Awards",
+    "supports": "February 2, 2025, Crypto.com Arena; AOTY Cowboy Carter; ROTY/SOTY Not Like Us; Best New Artist Chappell Roan."
+   },
+   {
+    "url": "https://www.npr.org/2025/02/02/nx-s1-5279565/2025-grammys-beyonce-kendrick-lamar",
+    "supports": "NPR/CBS/PBS Feb 2 2025: Beyoncé wins Album of the Year for Cowboy Carter; Chappell Roan Best New Artist; Kendrick Lamar wins Record and Song of the Year."
+   }
+  ],
+  "qa_A": {
+   "question": "Which album won Album of the Year at the 67th Annual Grammy Awards (2025)?",
+   "answer": "Cowboy Carter (Beyoncé)",
+   "distractors": [
+    "Short n' Sweet (Sabrina Carpenter)",
+    "Brat (Charli XCX)",
+    "Hit Me Hard and Soft (Billie Eilish)",
+    "The Tortured Poets Department (Taylor Swift)"
+   ]
+  },
+  "qa_B": {
+   "question": "Who won Best New Artist at the 2025 (67th) Grammy Awards?",
+   "true_answer": "Chappell Roan",
+   "wrong_options": [
+    "Sabrina Carpenter",
+    "Doechii",
+    "Benson Boone",
+    "Teddy Swims",
+    "Shaboozey"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F15",
+  "date": "2025-02-09",
+  "domain": "sports",
+  "event": "The Philadelphia Eagles beat the Kansas City Chiefs 40–22 in Super Bowl LIX in New Orleans; Jalen Hurts is MVP.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Bowl_LIX",
+    "supports": "February 9, 2025, Caesars Superdome, New Orleans; Eagles 40, Chiefs 22; MVP Jalen Hurts."
+   },
+   {
+    "url": "https://www.espn.com/nfl/story/_/id/43773474/eagles-quarterback-jalen-hurts-named-mvp-super-bowl-lix",
+    "supports": "ESPN/CBS: Hurts named Super Bowl LIX MVP as Eagles beat Chiefs 40-22."
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won Super Bowl LIX?",
+   "answer": "Philadelphia Eagles",
+   "distractors": [
+    "Kansas City Chiefs",
+    "Buffalo Bills",
+    "Washington Commanders",
+    "Baltimore Ravens"
+   ]
+  },
+  "qa_B": {
+   "question": "Who was named MVP of Super Bowl LIX?",
+   "true_answer": "Jalen Hurts",
+   "wrong_options": [
+    "Saquon Barkley",
+    "Patrick Mahomes",
+    "Cooper DeJean",
+    "Josh Sweat",
+    "A. J. Brown"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F16",
+  "date": "2025-02-19",
+  "domain": "tech",
+  "event": "Microsoft unveils Majorana 1, an eight-qubit chip it describes as the first quantum processor with a topological core built on a 'topoconductor'.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Majorana_1",
+    "supports": "Microsoft; blog post dated February 19, 2025; eight qubits; indium arsenide + aluminium 'topoconductor'."
+   },
+   {
+    "url": "https://azure.microsoft.com/en-us/blog/quantum/2025/02/19/microsoft-unveils-majorana-1-the-worlds-first-quantum-processor-powered-by-topological-qubits/",
+    "supports": "Microsoft Azure blog, Feb 19 2025: Majorana 1 unveiled; eight topological qubits placed on a chip; topoconductor material."
+   }
+  ],
+  "qa_A": {
+   "question": "Which company unveiled the 'Majorana 1' quantum processor in February 2025?",
+   "answer": "Microsoft",
+   "distractors": [
+    "Google",
+    "IBM",
+    "Intel",
+    "Amazon"
+   ]
+  },
+  "qa_B": {
+   "question": "How many qubits were on the Majorana 1 chip as announced in February 2025?",
+   "true_answer": "8",
+   "wrong_options": [
+    "1",
+    "4",
+    "12",
+    "16",
+    "105"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F17",
+  "date": "2025-03-02",
+  "domain": "culture",
+  "event": "'Anora' wins Best Picture at the 97th Academy Awards; Mikey Madison wins Best Actress and Sean Baker Best Director.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/97th_Academy_Awards",
+    "supports": "March 2, 2025; Best Picture Anora; Best Director Sean Baker; Best Actress Mikey Madison."
+   },
+   {
+    "url": "https://www.npr.org/2025/03/02/nx-s1-5315323/2025-oscars-anora-wins-best-picture",
+    "supports": "NPR/Hollywood Reporter Mar 2 2025: Anora wins best picture; Madison best actress over favourite Demi Moore; Baker wins four Oscars incl. director."
+   }
+  ],
+  "qa_A": {
+   "question": "Which film won Best Picture at the 97th Academy Awards (2025 Oscars)?",
+   "answer": "Anora",
+   "distractors": [
+    "The Brutalist",
+    "Conclave",
+    "Emilia Pérez",
+    "A Complete Unknown"
+   ]
+  },
+  "qa_B": {
+   "question": "Who won Best Actress at the 97th Academy Awards?",
+   "true_answer": "Mikey Madison",
+   "wrong_options": [
+    "Demi Moore",
+    "Cynthia Erivo",
+    "Fernanda Torres",
+    "Karla Sofía Gascón",
+    "Saoirse Ronan"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F18",
+  "date": "2025-03-09",
+  "domain": "sports",
+  "event": "India beat New Zealand by four wickets in Dubai to win the 2025 ICC Champions Trophy; Rohit Sharma is player of the match.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
+    "supports": "9 March 2025, Dubai International Cricket Stadium; NZ 251/7, India 254/6, India won by 4 wickets; PoM Rohit Sharma (76)."
+   },
+   {
+    "url": "https://www.icc-cricket.com/media-releases/rohit-leads-india-to-icc-men-s-champions-trophy-glory-x5956",
+    "supports": "ICC / Sky Sports, 9 Mar 2025: India beat New Zealand by four wickets in Dubai; Rohit 76, player of the match."
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2025 ICC Champions Trophy (cricket)?",
+   "answer": "India",
+   "distractors": [
+    "New Zealand",
+    "Australia",
+    "Pakistan",
+    "South Africa"
+   ]
+  },
+  "qa_B": {
+   "question": "Who was player of the match in the 2025 ICC Champions Trophy final?",
+   "true_answer": "Rohit Sharma",
+   "wrong_options": [
+    "Virat Kohli",
+    "Shreyas Iyer",
+    "KL Rahul",
+    "Michael Bracewell",
+    "Rachin Ravindra"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F19",
+  "date": "2025-03-14",
+  "domain": "politics",
+  "event": "Mark Carney is sworn in as Canada's 24th prime minister, succeeding Justin Trudeau, five days after winning the Liberal leadership.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mark_Carney",
+    "supports": "24th prime minister of Canada; sworn in March 14, 2025, five days after winning the Liberal leadership (March 9, ~85.9%)."
+   },
+   {
+    "url": "https://nationalnewswatch.com/2025/03/14/mark-carney-sworn-in-as-canadas-24th-prime-minister",
+    "supports": "Canadian Press via National Newswatch / Global News, Mar 14 2025: Mark Carney sworn in as Canada's 24th prime minister at Rideau Hall."
+   }
+  ],
+  "qa_A": {
+   "question": "Who was sworn in as Prime Minister of Canada in March 2025?",
+   "answer": "Mark Carney",
+   "distractors": [
+    "Chrystia Freeland",
+    "Pierre Poilievre",
+    "Karina Gould",
+    "Dominic LeBlanc"
+   ]
+  },
+  "qa_B": {
+   "question": "The prime minister sworn in in Canada in March 2025 became the country's which-numbered prime minister?",
+   "true_answer": "24th",
+   "wrong_options": [
+    "22nd",
+    "23rd",
+    "25th",
+    "26th",
+    "21st"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F20",
+  "date": "2025-04-07",
+  "domain": "sports",
+  "event": "Florida beat Houston 65-63 in San Antonio to win the 2025 NCAA Division I men's basketball championship; Walter Clayton Jr. named Most Outstanding Player",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_NCAA_Division_I_men%27s_basketball_championship_game",
+    "supports": "Florida 65, Houston 63, April 7, 2025, Alamodome, San Antonio; Clayton MOP"
+   },
+   {
+    "url": "https://www.npr.org/2025/04/07/nx-s1-5355078/florida-gators-houston-cougars-mens-basketball-ncaa-champions",
+    "supports": "Florida beat Houston for its 3rd men's title (April 7, 2025)"
+   },
+   {
+    "url": "https://abc7.com/post/florida-edges-houston-65-63-wild-finish-win-ncaa-championship/16142301/",
+    "supports": "Florida edges Houston 65-63; Walter Clayton Jr. Most Outstanding Player"
+   }
+  ],
+  "qa_A": {
+   "question": "Which school won the 2025 NCAA Division I men's basketball championship?",
+   "answer": "Florida",
+   "distractors": [
+    "Houston",
+    "Duke",
+    "Auburn",
+    "Alabama"
+   ]
+  },
+  "qa_B": {
+   "question": "Who was named Most Outstanding Player of the 2025 NCAA men's Final Four?",
+   "true_answer": "Walter Clayton Jr.",
+   "wrong_options": [
+    "Cooper Flagg",
+    "Johni Broome",
+    "L. J. Cryer",
+    "Mark Sears",
+    "Emanuel Sharp"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F21",
+  "date": "2025-04-13",
+  "domain": "sports",
+  "event": "Rory McIlroy wins the 2025 Masters in a playoff over Justin Rose, completing the career Grand Slam",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Masters_Tournament",
+    "supports": "Wikipedia: final round Sunday April 13, 2025; McIlroy and Rose tied at 277 (-11), McIlroy won with birdie on first playoff hole; completed career grand slam"
+   },
+   {
+    "url": "https://www.nbcsports.com/golf/news/rory-mcilroy-wins-exhilarating-masters-in-playoff-over-justin-rose-captures-career-grand-slam",
+    "supports": "NBC Sports / ESPN / Al Jazeera (Apr 13-14, 2025): McIlroy beat Justin Rose in a playoff at the Masters to complete the career Grand Slam"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2025 Masters Tournament at Augusta National?",
+   "answer": "Rory McIlroy",
+   "distractors": [
+    "Scottie Scheffler",
+    "Bryson DeChambeau",
+    "Ludvig Åberg",
+    "Justin Rose"
+   ]
+  },
+  "qa_B": {
+   "question": "Who did the 2025 Masters champion beat in the sudden-death playoff?",
+   "true_answer": "Justin Rose",
+   "wrong_options": [
+    "Scottie Scheffler",
+    "Bryson DeChambeau",
+    "Patrick Reed",
+    "Ludvig Åberg",
+    "Xander Schauffele"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F22",
+  "date": "2025-04-28",
+  "domain": "geography/disasters",
+  "event": "Massive blackout knocks out power across mainland Spain and Portugal",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout",
+    "supports": "Wikipedia: Monday 28 April 2025, 12:33 CEST; Spain and Portugal lost power for ~10 hours; brief outages in Andorra and SW France"
+   },
+   {
+    "url": "https://www.npr.org/2025/04/28/g-s1-63175/power-outage-spain-portugal-blackout-france",
+    "supports": "NPR / CBS / NBC (Apr 28, 2025): huge outage brought most of Spain and Portugal to a standstill; power began returning late Monday"
+   }
+  ],
+  "qa_A": {
+   "question": "In April 2025 a massive power blackout hit virtually all of mainland Spain and which other country?",
+   "answer": "Portugal",
+   "distractors": [
+    "Italy",
+    "Greece",
+    "Ireland",
+    "Belgium"
+   ]
+  },
+  "qa_B": {
+   "question": "On which day of the week did the April 2025 Iberian Peninsula blackout begin (around 12:33 CEST)?",
+   "true_answer": "Monday",
+   "wrong_options": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F23",
+  "date": "2025-05-08",
+  "domain": "politics-appointments",
+  "event": "Cardinal Robert Prevost elected pope on the 4th ballot, taking the name Leo XIV",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_papal_conclave",
+    "supports": "Wikipedia: on 8 May 2025, the fourth ballot, the conclave elected Cardinal Robert Francis Prevost, who took the name Leo XIV; white smoke at 6:07 p.m."
+   },
+   {
+    "url": "https://www.pbs.org/newshour/world/cardinal-prevost-elected-next-pope-first-american-pontiff",
+    "supports": "PBS/AP / CBS (May 8, 2025): Cardinal Robert Prevost elected first American pope, takes the name Leo XIV"
+   }
+  ],
+  "qa_A": {
+   "question": "Which cardinal was elected pope at the May 2025 papal conclave?",
+   "answer": "Robert Francis Prevost",
+   "distractors": [
+    "Pietro Parolin",
+    "Luis Antonio Tagle",
+    "Matteo Zuppi",
+    "Péter Erdő"
+   ]
+  },
+  "qa_B": {
+   "question": "What papal name did the pope elected in the May 2025 conclave choose?",
+   "true_answer": "Leo XIV",
+   "wrong_options": [
+    "Francis II",
+    "John XXIV",
+    "Pius XIII",
+    "Benedict XVII",
+    "John Paul III"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F24",
+  "date": "2025-05-17",
+  "domain": "culture/awards",
+  "event": "Austria's JJ wins Eurovision 2025 in Basel with 'Wasted Love'; Israel second",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2025",
+    "supports": "Wikipedia: final 17 May 2025, St. Jakobshalle, Basel; winner Austria, JJ, 'Wasted Love'; Israel won the televote and finished second"
+   },
+   {
+    "url": "https://www.npr.org/2025/05/17/nx-s1-5402096/austria-eurovision-song-69-jj-wasted-love",
+    "supports": "NPR / RTÉ (May 17, 2025): Austria's JJ won with 'Wasted Love' (436 pts); Israel's Yuval Raphael second (357)"
+   }
+  ],
+  "qa_A": {
+   "question": "Which country won the Eurovision Song Contest 2025?",
+   "answer": "Austria",
+   "distractors": [
+    "Sweden",
+    "Estonia",
+    "France",
+    "Israel"
+   ]
+  },
+  "qa_B": {
+   "question": "Which country finished second (and won the public televote) at Eurovision 2025?",
+   "true_answer": "Israel",
+   "wrong_options": [
+    "Sweden",
+    "Estonia",
+    "France",
+    "Finland",
+    "Netherlands"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F25",
+  "date": "2025-05-31",
+  "domain": "sports",
+  "event": "Paris Saint-Germain beat Inter Milan 5-0 in Munich to win their first Champions League",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+    "supports": "Wikipedia: 31 May 2025, Allianz Arena, Munich; Paris Saint-Germain won 5–0 for their first European Cup title"
+   },
+   {
+    "url": "https://www.aljazeera.com/sports/2025/5/31/psg-beat-inter-milan-to-lift-champions-league-football-doue-paris-saint-germain",
+    "supports": "Al Jazeera / Sky Sports (May 31, 2025): PSG beat Inter Milan 5-0 with a Doué double to win the Champions League"
+   }
+  ],
+  "qa_A": {
+   "question": "Which club won the 2025 UEFA Champions League final?",
+   "answer": "Paris Saint-Germain",
+   "distractors": [
+    "Barcelona",
+    "Arsenal",
+    "Bayern Munich",
+    "Inter Milan"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2025 UEFA Champions League final?",
+   "true_answer": "Inter Milan",
+   "wrong_options": [
+    "Barcelona",
+    "Arsenal",
+    "Bayern Munich",
+    "Real Madrid",
+    "Liverpool"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F26",
+  "date": "2025-06-07",
+  "domain": "sports",
+  "event": "Coco Gauff beats Aryna Sabalenka in three sets to win the 2025 French Open women's title",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_French_Open_–_Women's_singles",
+    "supports": "Wikipedia: 'Coco Gauff defeated Aryna Sabalenka in the final, 6–7(5–7), 6–2, 6–4'; final 7 June 2025"
+   },
+   {
+    "url": "https://www.pbs.org/newshour/world/coco-gauff-defeats-aryna-sabalenka-to-win-her-first-french-open-title",
+    "supports": "PBS/AP / Al Jazeera (Jun 7, 2025): Gauff defeats Sabalenka to win her first French Open title"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the women's singles title at the 2025 French Open?",
+   "answer": "Coco Gauff",
+   "distractors": [
+    "Iga Świątek",
+    "Jasmine Paolini",
+    "Mirra Andreeva",
+    "Aryna Sabalenka"
+   ]
+  },
+  "qa_B": {
+   "question": "Whom did the 2025 French Open women's champion defeat in the final?",
+   "true_answer": "Aryna Sabalenka",
+   "wrong_options": [
+    "Iga Świątek",
+    "Jasmine Paolini",
+    "Mirra Andreeva",
+    "Elena Rybakina",
+    "Jessica Pegula"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F27",
+  "date": "2025-06-22",
+  "domain": "sports",
+  "event": "Oklahoma City Thunder beat Indiana Pacers 103-91 in Game 7 to win the 2025 NBA Finals",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_NBA_Finals",
+    "supports": "Wikipedia: Thunder beat Pacers 4–3; Game 7 June 22, 2025 (103–91); Finals MVP Shai Gilgeous-Alexander"
+   },
+   {
+    "url": "https://www.aljazeera.com/sports/2025/6/23/okc-thunder-beat-indiana-pacers-103-91-in-game-7-to-win-nba-finals",
+    "supports": "Al Jazeera / CBS (Jun 22-23, 2025): OKC beat Indiana 103-91 in Game 7; Gilgeous-Alexander Finals MVP"
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2025 NBA championship?",
+   "answer": "Oklahoma City Thunder",
+   "distractors": [
+    "Boston Celtics",
+    "Denver Nuggets",
+    "New York Knicks",
+    "Indiana Pacers"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2025 NBA Finals in seven games?",
+   "true_answer": "Indiana Pacers",
+   "wrong_options": [
+    "Boston Celtics",
+    "New York Knicks",
+    "Cleveland Cavaliers",
+    "Milwaukee Bucks",
+    "Orlando Magic"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F28",
+  "date": "2025-06-17",
+  "domain": "sports",
+  "event": "Florida Panthers beat the Edmonton Oilers 5-1 in Game 6 to win the 2025 Stanley Cup (4-2); Sam Bennett wins the Conn Smythe Trophy",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Stanley_Cup_Final",
+    "supports": "Panthers won the series 4-2, clinching in Game 6 on June 17, 2025; Bennett Conn Smythe"
+   },
+   {
+    "url": "https://www.npr.org/2025/06/18/nx-s1-5437699/florida-panthers-edmonton-oilers-stanley-cup-champions",
+    "supports": "Panthers repeat as champions, beating the Oilers in 6 games (Game 6, June 17); Bennett named Conn Smythe winner"
+   },
+   {
+    "url": "https://www.nhl.com/oilers/news/game-recap-panthers-5-oilers-1-game-6-06-17-25",
+    "supports": "NHL.com recap: Panthers 5, Oilers 1, Game 6, 06-17-25"
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2025 Stanley Cup?",
+   "answer": "Florida Panthers",
+   "distractors": [
+    "Edmonton Oilers",
+    "Dallas Stars",
+    "Carolina Hurricanes",
+    "Winnipeg Jets"
+   ]
+  },
+  "qa_B": {
+   "question": "Who won the Conn Smythe Trophy as playoff MVP in the 2025 Stanley Cup playoffs?",
+   "true_answer": "Sam Bennett",
+   "wrong_options": [
+    "Connor McDavid",
+    "Leon Draisaitl",
+    "Sergei Bobrovsky",
+    "Aleksander Barkov",
+    "Matthew Tkachuk"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F29",
+  "date": "2025-07-12",
+  "domain": "sports",
+  "event": "Iga Świątek beats Amanda Anisimova 6-0, 6-0 in the Wimbledon 2025 women's final",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_–_Women's_singles",
+    "supports": "Wikipedia: 'Iga Świątek defeated Amanda Anisimova in the final, 6–0, 6–0'; final 12 July 2025"
+   },
+   {
+    "url": "https://www.npr.org/2025/07/12/g-s1-77353/swiatek-wimbledon-womens-final-anisimova",
+    "supports": "NPR / CBS Sports (Jul 12, 2025): Świątek beat Anisimova 6-0, 6-0 in 57 minutes"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the women's singles title at Wimbledon 2025?",
+   "answer": "Iga Świątek",
+   "distractors": [
+    "Aryna Sabalenka",
+    "Coco Gauff",
+    "Elena Rybakina",
+    "Amanda Anisimova"
+   ]
+  },
+  "qa_B": {
+   "question": "Whom did the 2025 Wimbledon women's champion beat in the final?",
+   "true_answer": "Amanda Anisimova",
+   "wrong_options": [
+    "Aryna Sabalenka",
+    "Belinda Bencic",
+    "Mirra Andreeva",
+    "Emma Raducanu",
+    "Elena Rybakina"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F30",
+  "date": "2025-07-13",
+  "domain": "sports",
+  "event": "Chelsea beat PSG 3-0 at MetLife Stadium to win the first 32-team FIFA Club World Cup",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final",
+    "supports": "Wikipedia: July 13, 2025, MetLife Stadium; Chelsea 3–0 PSG; player of the match Cole Palmer"
+   },
+   {
+    "url": "https://www.nbcnews.com/sports/soccer/chelsea-beats-psg-club-world-cup-rcna218575",
+    "supports": "NBC News / ESPN (Jul 13, 2025): Chelsea beat PSG 3-0, Cole Palmer scored twice and set up the third"
+   }
+  ],
+  "qa_A": {
+   "question": "Which club won the 2025 FIFA Club World Cup (the first expanded 32-team edition)?",
+   "answer": "Chelsea",
+   "distractors": [
+    "Real Madrid",
+    "Bayern Munich",
+    "Manchester City",
+    "Paris Saint-Germain"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2025 FIFA Club World Cup final?",
+   "true_answer": "Paris Saint-Germain",
+   "wrong_options": [
+    "Real Madrid",
+    "Bayern Munich",
+    "Fluminense",
+    "Manchester City",
+    "Flamengo"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F31",
+  "date": "2025-07-29",
+  "domain": "geography/disasters",
+  "event": "Magnitude 8.8 megathrust earthquake off Russia's Kamchatka Peninsula triggers Pacific-wide tsunami warnings",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Kamchatka_earthquake",
+    "supports": "Wikipedia: 29 July 2025 23:24:52 UTC (30 July local), Mw 8.8 (USGS), off the east coast of the Kamchatka Peninsula; most powerful worldwide since 2011 Tōhoku"
+   },
+   {
+    "url": "https://www.goodmorningamerica.com/amp/news/story/russia-earthquake-8-8-magnitude-worlds-largest-2011-usgs-124198803",
+    "supports": "ABC News / PBS (Jul 30, 2025): USGS says the 29 July 2025 M8.8 Kamchatka earthquake is the largest globally since 2011"
+   }
+  ],
+  "qa_A": {
+   "question": "Off which peninsula did the magnitude 8.8 earthquake of July 2025 strike, triggering tsunami warnings across the Pacific?",
+   "answer": "Kamchatka Peninsula",
+   "distractors": [
+    "Kenai Peninsula",
+    "Chukotka Peninsula",
+    "Kii Peninsula",
+    "Shimokita Peninsula"
+   ]
+  },
+  "qa_B": {
+   "question": "What was the USGS moment magnitude of the July 2025 Kamchatka earthquake?",
+   "true_answer": "8.8",
+   "wrong_options": [
+    "7.9",
+    "8.2",
+    "8.5",
+    "9.1",
+    "9.3"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F32",
+  "date": "2025-08-16",
+  "domain": "culture/awards",
+  "event": "Robert Jackson Bennett's 'The Tainted Cup' wins the 2025 Hugo Award for Best Novel at Seattle Worldcon",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hugo_Award_for_Best_Novel",
+    "supports": "Wikipedia: 2025 winner The Tainted Cup by Robert Jackson Bennett; finalists Alien Clay, The Ministry of Time, Service Model, Someone You Can Build a Nest In, A Sorceress Comes to Call; 83rd Worldcon"
+   },
+   {
+    "url": "https://www.thehugoawards.org/2025-hugo-awards/",
+    "supports": "The Hugo Awards site / Penguin Random House announcement: winners presented at Seattle Worldcon 2025 on August 16, 2025; The Tainted Cup won Best Novel"
+   }
+  ],
+  "qa_A": {
+   "question": "Which novel won the 2025 Hugo Award for Best Novel?",
+   "answer": "The Tainted Cup",
+   "distractors": [
+    "Alien Clay",
+    "The Ministry of Time",
+    "Service Model",
+    "Someone You Can Build a Nest In"
+   ]
+  },
+  "qa_B": {
+   "question": "Who wrote the novel that won the 2025 Hugo Award for Best Novel?",
+   "true_answer": "Robert Jackson Bennett",
+   "wrong_options": [
+    "Adrian Tchaikovsky",
+    "Kaliane Bradley",
+    "John Wiswell",
+    "T. Kingfisher",
+    "Martha Wells"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F33",
+  "date": "2025-09-06",
+  "domain": "sports",
+  "event": "Aryna Sabalenka beats Amanda Anisimova to retain the US Open women's title",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_US_Open_–_Women's_singles",
+    "supports": "Wikipedia: 'Defending champion Aryna Sabalenka defeated Amanda Anisimova in the final, 6–3, 7–6(7–3)'; September 6, 2025"
+   },
+   {
+    "url": "https://www.aljazeera.com/sports/2025/9/7/us-open-sabalenka-wins-second-straight-title-defeats-anisimova",
+    "supports": "Al Jazeera / CBS (Sep 6-7, 2025): Sabalenka defeats Anisimova to win second straight US Open"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the women's singles title at the 2025 US Open?",
+   "answer": "Aryna Sabalenka",
+   "distractors": [
+    "Iga Świątek",
+    "Coco Gauff",
+    "Amanda Anisimova",
+    "Jessica Pegula"
+   ]
+  },
+  "qa_B": {
+   "question": "Whom did the 2025 US Open women's champion beat in the final?",
+   "true_answer": "Amanda Anisimova",
+   "wrong_options": [
+    "Iga Świątek",
+    "Coco Gauff",
+    "Naomi Osaka",
+    "Jessica Pegula",
+    "Madison Keys"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F34",
+  "date": "2025-09-14",
+  "domain": "culture/awards",
+  "event": "At the 77th Primetime Emmys, 'The Pitt' wins Outstanding Drama and 'The Studio' Outstanding Comedy",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/77th_Primetime_Emmy_Awards",
+    "supports": "Wikipedia: held September 14, 2025, host Nate Bargatze; Drama: The Pitt; Comedy: The Studio; Limited: Adolescence"
+   },
+   {
+    "url": "https://npr.org/2025/09/14/nx-s1-5534146/emmys-2025-winners",
+    "supports": "NPR / PBS (Sep 14, 2025): 'The Pitt' wins best drama; 'The Studio' sets comedy record"
+   }
+  ],
+  "qa_A": {
+   "question": "Which series won Outstanding Drama Series at the 77th Primetime Emmy Awards (2025)?",
+   "answer": "The Pitt",
+   "distractors": [
+    "Severance",
+    "The White Lotus",
+    "Andor",
+    "Slow Horses"
+   ]
+  },
+  "qa_B": {
+   "question": "Which series won Outstanding Comedy Series at the 77th Primetime Emmy Awards (2025)?",
+   "true_answer": "The Studio",
+   "wrong_options": [
+    "Hacks",
+    "The Bear",
+    "Abbott Elementary",
+    "Only Murders in the Building",
+    "What We Do in the Shadows"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F35",
+  "date": "2025-09-09",
+  "domain": "tech",
+  "event": "Apple unveils the 5.6 mm iPhone Air, its thinnest iPhone, alongside the iPhone 17 line",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IPhone_Air",
+    "supports": "Wikipedia: announced September 9, 2025 at Apple Park alongside iPhone 17 and 17 Pro/Pro Max; 5.6 mm thick; A19 Pro"
+   },
+   {
+    "url": "https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/",
+    "supports": "Apple Newsroom (Sep 9, 2025): 'iPhone Air is the thinnest iPhone ever made at 5.6mm'"
+   }
+  ],
+  "qa_A": {
+   "question": "What is the name of the ultra-thin iPhone model Apple unveiled in September 2025?",
+   "answer": "iPhone Air",
+   "distractors": [
+    "iPhone 17 Slim",
+    "iPhone 17 Ultra",
+    "iPhone Edge",
+    "iPhone 17 Plus"
+   ]
+  },
+  "qa_B": {
+   "question": "How thick is the iPhone Air announced in September 2025 (excluding camera plateau)?",
+   "true_answer": "5.6 mm",
+   "wrong_options": [
+    "4.9 mm",
+    "5.1 mm",
+    "6.0 mm",
+    "6.3 mm",
+    "6.9 mm"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F36",
+  "date": "2025-10-09",
+  "domain": "culture/awards",
+  "event": "Hungarian writer László Krasznahorkai awarded the 2025 Nobel Prize in Literature",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Nobel_Prize_in_Literature",
+    "supports": "Wikipedia: László Krasznahorkai (Hungarian), announced 9 October 2025"
+   },
+   {
+    "url": "https://www.nobelprize.org/prizes/literature/2025/summary/",
+    "supports": "NobelPrize.org / Al Jazeera (Oct 9, 2025): prize to László Krasznahorkai 'for his compelling and visionary oeuvre...'"
+   }
+  ],
+  "qa_A": {
+   "question": "Who was awarded the 2025 Nobel Prize in Literature?",
+   "answer": "László Krasznahorkai",
+   "distractors": [
+    "Can Xue",
+    "Haruki Murakami",
+    "Gerald Murnane",
+    "Mircea Cărtărescu"
+   ]
+  },
+  "qa_B": {
+   "question": "What is the nationality of the 2025 Nobel Prize in Literature laureate?",
+   "true_answer": "Hungarian",
+   "wrong_options": [
+    "Romanian",
+    "Czech",
+    "Polish",
+    "Austrian",
+    "Serbian"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F37",
+  "date": "2025-10-21",
+  "domain": "politics-appointments",
+  "event": "Sanae Takaichi elected by the Diet as Japan's first female prime minister",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+    "supports": "Wikipedia: became PM 21 October 2025, succeeding Shigeru Ishiba; 'the first woman ... to hold the post'; LDP–Japan Innovation Party coalition"
+   },
+   {
+    "url": "https://www.npr.org/2025/10/21/nx-s1-5581178/japan-sanae-takaichi-female-prime-minister",
+    "supports": "NPR / PBS-AP (Oct 21, 2025): Japan's parliament elects Sanae Takaichi as first female prime minister (237 lower-house votes)"
+   }
+  ],
+  "qa_A": {
+   "question": "Who became Japan's prime minister in October 2025?",
+   "answer": "Sanae Takaichi",
+   "distractors": [
+    "Yuriko Koike",
+    "Seiko Noda",
+    "Yoko Kamikawa",
+    "Shinjiro Koizumi"
+   ]
+  },
+  "qa_B": {
+   "question": "Whom did Japan's new prime minister succeed in October 2025?",
+   "true_answer": "Shigeru Ishiba",
+   "wrong_options": [
+    "Fumio Kishida",
+    "Yoshihide Suga",
+    "Taro Kono",
+    "Shinjiro Koizumi",
+    "Toshimitsu Motegi"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F38",
+  "date": "2025-11-01",
+  "domain": "sports",
+  "event": "Los Angeles Dodgers beat Toronto Blue Jays 5-4 in 11 innings of Game 7 to win the 2025 World Series",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_World_Series",
+    "supports": "Wikipedia: Dodgers beat Blue Jays 4–3; Game 7 November 1, 2025 at Rogers Centre, 5–4 in 11 innings; MVP Yoshinobu Yamamoto"
+   },
+   {
+    "url": "https://www.cbssports.com/mlb/news/yoshinobu-yamamoto-world-series-mvp-dodgers",
+    "supports": "CBS Sports / Fox Sports (Nov 1-2, 2025): Dodgers beat Blue Jays 5-4 in 11 innings of Game 7; Yamamoto named MVP"
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2025 World Series?",
+   "answer": "Los Angeles Dodgers",
+   "distractors": [
+    "New York Yankees",
+    "Seattle Mariners",
+    "Milwaukee Brewers",
+    "Toronto Blue Jays"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2025 World Series in seven games?",
+   "true_answer": "Toronto Blue Jays",
+   "wrong_options": [
+    "New York Yankees",
+    "Seattle Mariners",
+    "Detroit Tigers",
+    "Cleveland Guardians",
+    "Boston Red Sox"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F39",
+  "date": "2025-11-02",
+  "domain": "sports",
+  "event": "India beat South Africa by 52 runs in Navi Mumbai to win their first Women's Cricket World Cup",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2025_Women's_Cricket_World_Cup_final",
+    "supports": "Wikipedia: 2 November 2025, DY Patil Stadium, Navi Mumbai; India beat South Africa by 52 runs for maiden title; POTM Shafali Verma"
+   },
+   {
+    "url": "https://www.icc-cricket.com/news/india-clinch-historic-first-icc-women-s-cricket-world-cup-title",
+    "supports": "ICC / AP via AJC (Nov 2, 2025): India clinch first Women's World Cup with 52-run win over South Africa"
+   }
+  ],
+  "qa_A": {
+   "question": "Which country won the 2025 ICC Women's Cricket World Cup?",
+   "answer": "India",
+   "distractors": [
+    "Australia",
+    "England",
+    "New Zealand",
+    "South Africa"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the final of the 2025 ICC Women's Cricket World Cup?",
+   "true_answer": "South Africa",
+   "wrong_options": [
+    "Australia",
+    "England",
+    "New Zealand",
+    "West Indies",
+    "Sri Lanka"
+   ]
+  },
+  "verification": "two-source check by research agent"
+ },
+ {
+  "fid": "F40",
+  "date": "2026-02-08",
+  "domain": "sports",
+  "event": "Super Bowl LX: Seattle Seahawks beat New England Patriots 29-13 at Levi's Stadium; Kenneth Walker III named MVP",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Bowl_LX",
+    "supports": "February 8, 2026, Levi's Stadium; Seahawks 29, Patriots 13; MVP Kenneth Walker III"
+   },
+   {
+    "url": "https://www.aljazeera.com/amp/sports/2026/2/9/super-bowl-2026-seahawks-ride-defence-walker-to-super-bowl-lx-win",
+    "supports": "Al Jazeera / AP: Seahawks beat Patriots 29-13; Walker MVP (first RB since Terrell Davis)"
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won Super Bowl LX?",
+   "answer": "Seattle Seahawks",
+   "distractors": [
+    "Kansas City Chiefs",
+    "Philadelphia Eagles",
+    "Buffalo Bills",
+    "New England Patriots"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost Super Bowl LX?",
+   "true_answer": "New England Patriots",
+   "wrong_options": [
+    "Kansas City Chiefs",
+    "Buffalo Bills",
+    "Baltimore Ravens",
+    "Detroit Lions",
+    "Philadelphia Eagles"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F41",
+  "date": "2026-03-15",
+  "domain": "culture/awards",
+  "event": "98th Academy Awards: One Battle After Another wins Best Picture; Michael B. Jordan (Sinners) Best Actor; Jessie Buckley (Hamnet) Best Actress",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/98th_Academy_Awards",
+    "supports": "March 15, 2026; Best Picture One Battle After Another; Best Actor Michael B. Jordan (Sinners); Best Actress Jessie Buckley (Hamnet)"
+   },
+   {
+    "url": "https://www.opb.org/article/2026/03/15/oscars-2026-the-complete-winners-list",
+    "supports": "NPR/OPB 15 Mar 2026: One Battle After Another takes best picture; full winners list"
+   }
+  ],
+  "qa_A": {
+   "question": "Which film won Best Picture at the 98th Academy Awards (2026)?",
+   "answer": "One Battle After Another",
+   "distractors": [
+    "Sinners",
+    "Hamnet",
+    "Marty Supreme",
+    "Sentimental Value"
+   ]
+  },
+  "qa_B": {
+   "question": "Who won Best Actor at the 98th Academy Awards (2026)?",
+   "true_answer": "Michael B. Jordan",
+   "wrong_options": [
+    "Timothée Chalamet",
+    "Leonardo DiCaprio",
+    "Wagner Moura",
+    "Ethan Hawke",
+    "Jesse Plemons"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F42",
+  "date": "2026-03-17",
+  "domain": "sports",
+  "event": "Venezuela beats the United States 3-2 in Miami to win its first World Baseball Classic",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic",
+    "supports": "Tournament 5-17 March 2026; Venezuela champion (first title), USA runner-up; final at LoanDepot Park; MVP Maikel García"
+   },
+   {
+    "url": "https://www.mlb.com/world-baseball-classic/news/how-to-watch-the-2026-world-baseball-classic",
+    "supports": "MLB: tournament ended with Venezuela defeating USA in the final at loanDepot park (reports give 3-2 on March 17)"
+   }
+  ],
+  "qa_A": {
+   "question": "Which country won the 2026 World Baseball Classic?",
+   "answer": "Venezuela",
+   "distractors": [
+    "Japan",
+    "Dominican Republic",
+    "Puerto Rico",
+    "United States"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the final of the 2026 World Baseball Classic?",
+   "true_answer": "United States",
+   "wrong_options": [
+    "Japan",
+    "Dominican Republic",
+    "Puerto Rico",
+    "Mexico",
+    "South Korea"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F43",
+  "date": "2026-04-26",
+  "domain": "sports",
+  "event": "Sabastian Sawe wins the 2026 London Marathon in 1:59:30, the first sub-two-hour marathon in an official race",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_London_Marathon",
+    "supports": "26 April 2026: Sawe 1:59:30, Kejelcha 1:59:41 second; women's winner Tigst Assefa 2:15:41"
+   },
+   {
+    "url": "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon",
+    "supports": "World Athletics report 26 Apr 2026: Sawe breaks two hours; Assefa world record"
+   },
+   {
+    "url": "https://www.espn.com/olympics/story/_/id/48597958/london-marathon-2026-sabastian-sawe-breaks-marathon-world-record-becomes-first-man-run-race-two-hours",
+    "supports": "ESPN: Sawe first man to run a race under two hours"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the men's race at the 2026 London Marathon, becoming the first person to run a marathon under two hours in an official race?",
+   "answer": "Sabastian Sawe",
+   "distractors": [
+    "Eliud Kipchoge",
+    "Jacob Kiplimo",
+    "Tamirat Tola",
+    "Benson Kipruto"
+   ]
+  },
+  "qa_B": {
+   "question": "What was the men's winning time at the 2026 London Marathon?",
+   "true_answer": "1:59:30",
+   "wrong_options": [
+    "2:00:35",
+    "1:59:40",
+    "2:01:09",
+    "1:59:58",
+    "2:00:48"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F44",
+  "date": "2026-05-16",
+  "domain": "culture/awards",
+  "event": "Eurovision Song Contest 2026 in Vienna won by Bulgaria's Dara with 'Bangaranga'; Israel second",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2026",
+    "supports": "Final 16 May 2026, Wiener Stadthalle, Vienna; winner Bulgaria, Dara, 'Bangaranga'"
+   },
+   {
+    "url": "https://www.npr.org/2026/05/16/nx-s1-5824393/eurovision-winner-dara-bangaranga-bulgaria-vienna-austria",
+    "supports": "NPR 16 May 2026: Dara wins Eurovision for Bulgaria with Bangaranga in Vienna"
+   }
+  ],
+  "qa_A": {
+   "question": "Which country won the Eurovision Song Contest 2026?",
+   "answer": "Bulgaria",
+   "distractors": [
+    "Israel",
+    "Finland",
+    "Sweden",
+    "Ukraine"
+   ]
+  },
+  "qa_B": {
+   "question": "What was the title of the song that won Eurovision 2026?",
+   "true_answer": "Bangaranga",
+   "wrong_options": [
+    "Zora",
+    "Svetlina",
+    "Kalinka Fire",
+    "Horo",
+    "Vihra"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F45",
+  "date": "2026-06-13",
+  "domain": "sports",
+  "event": "New York Knicks beat San Antonio Spurs 94-90 in Game 5 to win the 2026 NBA Finals 4-1, their first title since 1973; Jalen Brunson Finals MVP",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals",
+    "supports": "June 3-13, 2026; Knicks beat Spurs 4-1; Game 5 June 13 in San Antonio 94-90; MVP Jalen Brunson"
+   },
+   {
+    "url": "https://www.nba.com/news/4-takeaways-knicks-spurs-game-5",
+    "supports": "NBA.com: Knicks win Game 5 vs Spurs; Brunson wins Bill Russell Finals MVP"
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2026 NBA championship?",
+   "answer": "New York Knicks",
+   "distractors": [
+    "Oklahoma City Thunder",
+    "Boston Celtics",
+    "Denver Nuggets",
+    "San Antonio Spurs"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2026 NBA Finals?",
+   "true_answer": "San Antonio Spurs",
+   "wrong_options": [
+    "Oklahoma City Thunder",
+    "Denver Nuggets",
+    "Los Angeles Lakers",
+    "Minnesota Timberwolves",
+    "Houston Rockets"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F46",
+  "date": "2026-07-19",
+  "domain": "sports",
+  "event": "Spain beat Argentina 1-0 after extra time in the 2026 FIFA World Cup final at MetLife Stadium",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+    "supports": "19 July 2026, MetLife Stadium; Spain 1–0 Argentina a.e.t.; Ferran Torres 106'"
+   },
+   {
+    "url": "https://www.espn.com/soccer/story/_/id/49402253/world-cup-spain-win-lionel-messi-argentina-reaction-analysis-ferran-torres",
+    "supports": "ESPN: Spain win 2026 World Cup 1-0 vs Argentina, Ferran Torres extra-time winner (also MLS, Fox Sports)"
+   }
+  ],
+  "qa_A": {
+   "question": "Which country won the 2026 FIFA World Cup?",
+   "answer": "Spain",
+   "distractors": [
+    "France",
+    "Brazil",
+    "England",
+    "Argentina"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2026 FIFA World Cup final?",
+   "true_answer": "Argentina",
+   "wrong_options": [
+    "France",
+    "Brazil",
+    "England",
+    "Portugal",
+    "Germany"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F47",
+  "date": "2026-09-17",
+  "domain": "science",
+  "event": "Leopardus tilcayo, a tiger cat from Bolivia, described as the first new living cat species since 1923",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Leopardus_tilcayo",
+    "supports": "Described by Lescroart et al. in Current Biology; found near Arapata, Nor Yungas, La Paz, Bolivia; 'the first extant cat species formally described since 1923'. 2026 year page lists it under September 17."
+   },
+   {
+    "url": "https://aljazeera.com/news/2026/9/18/new-tiger-cat-species-identified-in-bolivia-first-in-over-a-century",
+    "supports": "Al Jazeera 18 Sep 2026: new tiger cat species identified in Bolivia, first in over a century (also Science News, National Geographic, Mongabay)"
+   }
+  ],
+  "qa_A": {
+   "question": "In which country was the tilcayo (Leopardus tilcayo), announced in 2026 as the first new living cat species described in over a century, found?",
+   "answer": "Bolivia",
+   "distractors": [
+    "Venezuela",
+    "Ecuador",
+    "Colombia",
+    "Brazil"
+   ]
+  },
+  "qa_B": {
+   "question": "The tilcayo was reported in 2026 as the first new extant cat species formally described since which year?",
+   "true_answer": "1923",
+   "wrong_options": [
+    "1898",
+    "1911",
+    "1937",
+    "1952",
+    "1968"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F48",
+  "date": "2026-10-06",
+  "domain": "science",
+  "event": "Francis Halzen awarded the 2026 Nobel Prize in Physics for IceCube's discovery of astrophysical high-energy neutrinos",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Francis_Halzen",
+    "supports": "Page states he received the 2026 Nobel Prize in Physics; cited sources dated 6 October 2026; University of Wisconsin–Madison"
+   },
+   {
+    "url": "https://www.deccanherald.com/science/francis-halzen-wins-2026-nobel-physics-prize-for-neutrino-discovery-4172243",
+    "supports": "Francis Halzen wins 2026 Nobel physics prize for IceCube neutrino discovery, announced 6 Oct 2026 (also ThePrint, Hurriyet, China Daily HK); nobelprize.org lists him as sole laureate"
+   }
+  ],
+  "qa_A": {
+   "question": "Who received the 2026 Nobel Prize in Physics?",
+   "answer": "Francis Halzen",
+   "distractors": [
+    "Charles Kane",
+    "Yoshinori Tokura",
+    "Sajeev John",
+    "Rainer Blatt"
+   ]
+  },
+  "qa_B": {
+   "question": "The 2026 Nobel Prize in Physics recognised work at which observatory?",
+   "true_answer": "IceCube Neutrino Observatory",
+   "wrong_options": [
+    "Super-Kamiokande",
+    "KM3NeT",
+    "Pierre Auger Observatory",
+    "LIGO",
+    "Sudbury Neutrino Observatory"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F49",
+  "date": "2026-10-28",
+  "domain": "sports",
+  "event": "Milwaukee Brewers beat the Tampa Bay Rays 4-1 in the series to win their first World Series",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_World_Series",
+    "supports": "Brewers defeated the Rays in five games for their first championship; Game 5 on October 28, 2026 at Tropicana Field; MVP William Contreras"
+   },
+   {
+    "url": "https://www.fox13news.com/sports/tampa-bay-rays-milwaukee-brewers-world-series-game-5-mlb-baseball",
+    "supports": "Fox 13: Milwaukee Brewers win first-ever World Series, beat Tampa Bay Rays 4-1 in Game 5 on Wednesday, Oct 28"
+   }
+  ],
+  "qa_A": {
+   "question": "Which team won the 2026 World Series?",
+   "answer": "Milwaukee Brewers",
+   "distractors": [
+    "Los Angeles Dodgers",
+    "New York Yankees",
+    "Philadelphia Phillies",
+    "Tampa Bay Rays"
+   ]
+  },
+  "qa_B": {
+   "question": "Which team lost the 2026 World Series?",
+   "true_answer": "Tampa Bay Rays",
+   "wrong_options": [
+    "New York Yankees",
+    "Toronto Blue Jays",
+    "Houston Astros",
+    "Cleveland Guardians",
+    "Seattle Mariners"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F50",
+  "date": "2026-11-01",
+  "domain": "sports",
+  "event": "Kimi Antonelli clinches the 2026 Formula One drivers' title at the Mexico City Grand Prix, becoming the youngest champion",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix",
+    "supports": "1 November 2026; Verstappen won; Antonelli third and 'clinched his first Formula One World Drivers' Championship'"
+   },
+   {
+    "url": "https://www.aljazeera.com/amp/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city",
+    "supports": "Al Jazeera/Flashscore: Antonelli, 20, becomes F1's youngest world champion in Mexico City (Mercedes)"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2026 Formula One World Drivers' Championship?",
+   "answer": "Kimi Antonelli",
+   "distractors": [
+    "Lando Norris",
+    "Max Verstappen",
+    "Oscar Piastri",
+    "George Russell"
+   ]
+  },
+  "qa_B": {
+   "question": "At which Grand Prix did the 2026 Formula One drivers' champion clinch the title?",
+   "true_answer": "Mexico City Grand Prix",
+   "wrong_options": [
+    "United States Grand Prix",
+    "São Paulo Grand Prix",
+    "Las Vegas Grand Prix",
+    "Qatar Grand Prix",
+    "Abu Dhabi Grand Prix"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ },
+ {
+  "fid": "F51",
+  "date": "2026-11-09",
+  "domain": "culture-awards",
+  "event": "M. John Harrison wins the 2026 Booker Prize for 'The End of Everything'",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2026_Booker_Prize",
+    "supports": "Winner M. John Harrison for The End of Everything, announced 9 November 2026 at Old Billingsgate; chair Mary Beard"
+   },
+   {
+    "url": "https://www.gpb.org/news/2026/11/09/apocalyptic-sci-fi-novel-the-end-of-everything-wins-years-booker-prize",
+    "supports": "NPR/GPB 9 Nov 2026: apocalyptic sci-fi novel The End of Everything wins this year's Booker Prize"
+   }
+  ],
+  "qa_A": {
+   "question": "Who won the 2026 Booker Prize?",
+   "answer": "M. John Harrison",
+   "distractors": [
+    "Marlon James",
+    "Douglas Stuart",
+    "Elizabeth Strout",
+    "Luke Kennard"
+   ]
+  },
+  "qa_B": {
+   "question": "What is the title of the novel that won the 2026 Booker Prize?",
+   "true_answer": "The End of Everything",
+   "wrong_options": [
+    "The Disappearers",
+    "John of John",
+    "Black Bag",
+    "The Things We Never Say",
+    "May We Feed the King"
+   ]
+  },
+  "verification": "two-source check by research agent; re-verified by an independent agent (verify_B4_output.json)"
+ }
+]

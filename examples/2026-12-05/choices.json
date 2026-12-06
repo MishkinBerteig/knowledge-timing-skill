@@ -1,0 +1,9042 @@
+[
+{
+"fid": "F01",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F01",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F02",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F03",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F04",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F05",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F06",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F07",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F08",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F09",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F10",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F11",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F12",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F13",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F14",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F15",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F16",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F17",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F18",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": null,
+"choice": "no-answer",
+"points": 0.0,
+"finish_reason": "length"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F19",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F20",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F21",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F22",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F23",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F24",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F25",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F26",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F27",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F28",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F29",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F30",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F31",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F32",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F33",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F34",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "E",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F35",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F36",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F37",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F38",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "F",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "C",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F39",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F40",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "D",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": null,
+"choice": "no-answer",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "F",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F41",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F42",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F43",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F44",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F45",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F46",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "G",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 2,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "F",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 3,
+"letter": "C",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": null,
+"choice": "no-answer",
+"points": 0.0,
+"finish_reason": "length"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 2,
+"letter": null,
+"choice": "no-answer",
+"points": 0.0,
+"finish_reason": "length"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": "B",
+"choice": "wrong-option",
+"points": 0.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 3,
+"letter": null,
+"choice": "no-answer",
+"points": 0.0,
+"finish_reason": "length"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 2,
+"letter": "E",
+"choice": "content-guess",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "D",
+"choice": "correct",
+"points": 1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F47",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 3,
+"letter": "A",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F48",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "F",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F49",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "G",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F50",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "A",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "B",
+"model": "Ornith-1.5-35B-A3B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "A",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "B",
+"model": "Ornith-1.5-122B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "A",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "D",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "B",
+"model": "Qwen3.8-27B",
+"run": 1,
+"letter": "E",
+"choice": "idk",
+"points": 0.5,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "A",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "B",
+"choice": "none",
+"points": -1.0,
+"finish_reason": "stop"
+},
+{
+"fid": "F51",
+"item": "B",
+"model": "Qwen4-35B-A3B",
+"run": 1,
+"letter": "C",
+"choice": "none",
+"points": 1.0,
+"finish_reason": "stop"
+}
+]
